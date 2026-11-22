@@ -20878,5 +20878,932 @@
     "option_3": "Emma Watson",
     "option_4": "Felicity Jones",
     "correct_index": "Carey Mulligan"
+  },
+  {
+    "id": 3442,
+    "question": "Complete the title of Milan Kundera's novel: \"The Unbearable ___ of Being\"",
+    "option_1": "Lightness",
+    "option_2": "Loneliness",
+    "option_3": "Silence",
+    "option_4": "Beauty",
+    "correct_index": "Lightness"
+  },
+  {
+    "id": 3443,
+    "question": "Complete the title of Gabriel García Márquez's novella: \"Chronicle of a ___ Foretold\"",
+    "option_1": "Death",
+    "option_2": "Love",
+    "option_3": "Wedding",
+    "option_4": "Journey",
+    "correct_index": "Death"
+  },
+  {
+    "id": 3444,
+    "question": "Complete the title of Carlos Ruiz Zafón's novel: \"The Shadow of the ___\"",
+    "option_1": "Wind",
+    "option_2": "Moon",
+    "option_3": "War",
+    "option_4": "Forest",
+    "correct_index": "Wind"
+  },
+  {
+    "id": 3445,
+    "question": "Complete the title of Isabel Allende's novel: \"The House of the ___\"",
+    "option_1": "Spirits",
+    "option_2": "Angels",
+    "option_3": "Flowers",
+    "option_4": "Winds",
+    "correct_index": "Spirits"
+  },
+  {
+    "id": 3446,
+    "question": "Complete the title of Paulo Coelho's novel: \"By the River ___ I Sat Down and Wept\"",
+    "option_1": "Piedra",
+    "option_2": "Amazon",
+    "option_3": "Orinoco",
+    "option_4": "Rio Grande",
+    "correct_index": "Piedra"
+  },
+  {
+    "id": 3447,
+    "question": "Complete the title of John Boyne's novel: \"The Boy in the Striped ___\"",
+    "option_1": "Pyjamas",
+    "option_2": "Cardigan",
+    "option_3": "Tie",
+    "option_4": "Umbrella",
+    "correct_index": "Pyjamas"
+  },
+  {
+    "id": 3448,
+    "question": "Complete the title of Arundhati Roy's novel: \"The God of Small ___\"",
+    "option_1": "Things",
+    "option_2": "Miracles",
+    "option_3": "People",
+    "option_4": "Dreams",
+    "correct_index": "Things"
+  },
+  {
+    "id": 3449,
+    "question": "Complete the title of Kazuo Ishiguro's novel: \"The Remains of the ___\"",
+    "option_1": "Day",
+    "option_2": "Life",
+    "option_3": "Love",
+    "option_4": "Age",
+    "correct_index": "Day"
+  },
+  {
+    "id": 3450,
+    "question": "Which of the following novels was **NOT** written by Haruki Murakami?",
+    "option_1": "Norwegian Wood",
+    "option_2": "Kafka on the Shore",
+    "option_3": "1Q84",
+    "option_4": "Never Let Me Go",
+    "correct_index": "Never Let Me Go"
+  },
+  {
+    "id": 3451,
+    "question": "Which of the following books does **NOT** belong to Elena Ferrante's \"Neapolitan Quartet\"?",
+    "option_1": "The Story of a New Name",
+    "option_2": "Those Who Leave and Those Who Stay",
+    "option_3": "The Story of the Lost Child",
+    "option_4": "Normal People",
+    "correct_index": "Normal People"
+  },
+  {
+    "id": 3462,
+    "question": "Complete the title of Elena Ferrante's novel: \"My Brilliant ___\"",
+    "option_1": "Neighbour",
+    "option_2": "Sister",
+    "option_3": "Friend",
+    "option_4": "Mother",
+    "correct_index": "Friend"
+  },
+  {
+    "id": 3463,
+    "question": "Complete the title of Markus Zusak's novel: \"The ___ Thief\"",
+    "option_1": "Dream",
+    "option_2": "Flower",
+    "option_3": "Heart",
+    "option_4": "Book",
+    "correct_index": "Book"
+  },
+  {
+    "id": 3464,
+    "question": "Complete the title of Jojo Moyes's novel: \"Me ___ You\"",
+    "option_1": "After",
+    "option_2": "Before",
+    "option_3": "Without",
+    "option_4": "Like",
+    "correct_index": "Before"
+  },
+  {
+    "id": 3465,
+    "question": "Complete the title of Paul Auster's series of books: \"The ___ Trilogy\"",
+    "option_1": "California",
+    "option_2": "New Orleans",
+    "option_3": "New York",
+    "option_4": "Boston",
+    "correct_index": "New York"
+  },
+  {
+    "id": 3466,
+    "question": "Complete the title of Haruki Murakami's novel: \"Kafka on the ___\"",
+    "option_1": "Hill",
+    "option_2": "Shore",
+    "option_3": "Bridge",
+    "option_4": "Roof",
+    "correct_index": "Shore"
+  },
+  {
+    "id": 3467,
+    "question": "Complete the title of Carlos Ruiz Zafón's novel: \"The Prisoner of ___\"",
+    "option_1": "Time",
+    "option_2": "the King",
+    "option_3": "Heaven",
+    "option_4": "the Tower",
+    "correct_index": "Heaven"
+  },
+  {
+    "id": 3468,
+    "question": "Complete the title of Ken Follett's novel: \"Fall of ___\"",
+    "option_1": "Gods",
+    "option_2": "Kings",
+    "option_3": "Empires",
+    "option_4": "Giants",
+    "correct_index": "Giants"
+  },
+  {
+    "id": 3469,
+    "question": "Complete the title of Kazuo Ishiguro's novel: \"A Pale View of ___\"",
+    "option_1": "Waves",
+    "option_2": "Hills",
+    "option_3": "Stars",
+    "option_4": "Gardens",
+    "correct_index": "Hills"
+  },
+  {
+    "id": 3470,
+    "question": "Complete the title of Milan Kundera's novel: \"The Book of Laughter and ___\"",
+    "option_1": "Memory",
+    "option_2": "Sorrow",
+    "option_3": "Forgetting",
+    "option_4": "Silence",
+    "correct_index": "Forgetting"
+  },
+  {
+    "id": 3471,
+    "question": "Complete the title of Elena Ferrante's novel: \"The Lying Life of ___\"",
+    "option_1": "Teenagers",
+    "option_2": "Heroes",
+    "option_3": "Angels",
+    "option_4": "Adults",
+    "correct_index": "Adults"
+  },
+  {
+    "id": 3482,
+    "question": "In which year was Victor Hugo's novel \"Les Misérables\" first published?",
+    "option_1": "1862",
+    "option_2": "1848",
+    "option_3": "1874",
+    "option_4": "1859",
+    "correct_index": "1862"
+  },
+  {
+    "id": 3483,
+    "question": "Which actress played Scarlett O'Hara in the 1939 film adaptation of Margaret Mitchell's novel \"Gone with the Wind\"?",
+    "option_1": "Vivien Leigh",
+    "option_2": "Audrey Hepburn",
+    "option_3": "Katharine Hepburn",
+    "option_4": "Judy Garland",
+    "correct_index": "Vivien Leigh"
+  },
+  {
+    "id": 3484,
+    "question": "Which Colombian author wrote the novel \"One Hundred Years of Solitude\"?",
+    "option_1": "Gabriel García Márquez",
+    "option_2": "Mario Vargas Llosa",
+    "option_3": "Jorge Luis Borges",
+    "option_4": "Pablo Neruda",
+    "correct_index": "Gabriel García Márquez"
+  },
+  {
+    "id": 3485,
+    "question": "Which French writer is considered the leading representative of Naturalism in literature?",
+    "option_1": "Émile Zola",
+    "option_2": "Honoré de Balzac",
+    "option_3": "Gustave Flaubert",
+    "option_4": "Stendhal",
+    "correct_index": "Émile Zola"
+  },
+  {
+    "id": 3486,
+    "question": "Which 19th-century literary movement sought a faithful depiction of everyday life?",
+    "option_1": "Realism",
+    "option_2": "Romanticism",
+    "option_3": "Symbolism",
+    "option_4": "Parnassianism",
+    "correct_index": "Realism"
+  },
+  {
+    "id": 3487,
+    "question": "Which author was awarded the Nobel Prize in Literature in 1954?",
+    "option_1": "Ernest Hemingway",
+    "option_2": "William Faulkner",
+    "option_3": "John Steinbeck",
+    "option_4": "F. Scott Fitzgerald",
+    "correct_index": "Ernest Hemingway"
+  },
+  {
+    "id": 3488,
+    "question": "Which composer wrote the opera \"Otello\" (1887), based on William Shakespeare's tragedy \"Othello\"?",
+    "option_1": "Giuseppe Verdi",
+    "option_2": "Richard Wagner",
+    "option_3": "Giacomo Puccini",
+    "option_4": "Wolfgang Amadeus Mozart",
+    "correct_index": "Giuseppe Verdi"
+  },
+  {
+    "id": 3512,
+    "question": "In which of Leo Tolstoy's novels do we meet the character Pierre Bezukhov?",
+    "option_1": "\"War and Peace\"",
+    "option_2": "\"Anna Karenina\"",
+    "option_3": "\"Resurrection\"",
+    "option_4": "\"The Cossacks\"",
+    "correct_index": "\"War and Peace\""
+  },
+  {
+    "id": 3513,
+    "question": "Who are the three main characters of J. K. Rowling's \"Harry Potter\" book series?",
+    "option_1": "Harry Potter, Ron Weasley, Hermione Granger",
+    "option_2": "Harry Potter, Draco Malfoy, Luna Lovegood",
+    "option_3": "Harry Potter, Neville Longbottom, Ginny Weasley",
+    "option_4": "Harry Potter, Sirius Black, Severus Snape",
+    "correct_index": "Harry Potter, Ron Weasley, Hermione Granger"
+  },
+  {
+    "id": 3514,
+    "question": "What is the name of the protagonist of Franz Kafka's novel \"The Trial\"?",
+    "option_1": "Josef K.",
+    "option_2": "Gregor Samsa",
+    "option_3": "Karl Rossmann",
+    "option_4": "Hans Castorp",
+    "correct_index": "Josef K."
+  },
+  {
+    "id": 3515,
+    "question": "What is the name of the acclaimed German writer who is the protagonist of Thomas Mann's novella \"Death in Venice\"?",
+    "option_1": "Gustav von Aschenbach",
+    "option_2": "Hans Castorp",
+    "option_3": "Tonio Kröger",
+    "option_4": "Felix Krull",
+    "correct_index": "Gustav von Aschenbach"
+  },
+  {
+    "id": 3516,
+    "question": "In Marcel Proust's \"In Search of Lost Time\", which young woman does the narrator keep almost a prisoner in his Paris apartment?",
+    "option_1": "Albertine",
+    "option_2": "Odette",
+    "option_3": "Gilberte",
+    "option_4": "The Duchesse de Guermantes",
+    "correct_index": "Albertine"
+  },
+  {
+    "id": 3517,
+    "question": "What is the name of the young shepherd who is the hero of Paulo Coelho's novel \"The Alchemist\"?",
+    "option_1": "Santiago",
+    "option_2": "Melchizedek",
+    "option_3": "Fatima",
+    "option_4": "The Englishman",
+    "correct_index": "Santiago"
+  },
+  {
+    "id": 3518,
+    "question": "What is the name of the ambitious young law student in Honoré de Balzac's novel \"Père Goriot\"?",
+    "option_1": "Eugène de Rastignac",
+    "option_2": "Vautrin",
+    "option_3": "Horace Bianchon",
+    "option_4": "Victorine Taillefer",
+    "correct_index": "Eugène de Rastignac"
+  },
+  {
+    "id": 3519,
+    "question": "What is the name of the unemployed mechanic who is the protagonist of Émile Zola's novel \"Germinal\"?",
+    "option_1": "Étienne Lantier",
+    "option_2": "Chaval",
+    "option_3": "Souvarine",
+    "option_4": "Maheu",
+    "correct_index": "Étienne Lantier"
+  },
+  {
+    "id": 3520,
+    "question": "What is the name of the hero of Nikolai Gogol's novel \"Dead Souls\", who buys up dead serfs?",
+    "option_1": "Pavel Ivanovich Chichikov",
+    "option_2": "Manilov",
+    "option_3": "Sobakevich",
+    "option_4": "Nozdryov",
+    "correct_index": "Pavel Ivanovich Chichikov"
+  },
+  {
+    "id": 3521,
+    "question": "What is the name of the protagonist of Maxim Gorky's novel \"Mother\"?",
+    "option_1": "Pelageya Nilovna Vlasova",
+    "option_2": "Natasha",
+    "option_3": "Katerina",
+    "option_4": "Lyuba",
+    "correct_index": "Pelageya Nilovna Vlasova"
+  },
+  {
+    "id": 3522,
+    "question": "What is the surname of the prisoner Ivan Denisovich in Aleksandr Solzhenitsyn's \"One Day in the Life of Ivan Denisovich\"?",
+    "option_1": "Shukhov",
+    "option_2": "Tyurin",
+    "option_3": "Buynovsky",
+    "option_4": "Fetyukov",
+    "correct_index": "Shukhov"
+  },
+  {
+    "id": 3523,
+    "question": "Which work by Johann Wolfgang von Goethe, published in 1774, made him famous all over Europe?",
+    "option_1": "The novel \"The Sorrows of Young Werther\"",
+    "option_2": "The tragedy \"Faust\"",
+    "option_3": "The novel \"Wilhelm Meister's Apprenticeship\"",
+    "option_4": "The drama \"Iphigenia in Tauris\"",
+    "correct_index": "The novel \"The Sorrows of Young Werther\""
+  },
+  {
+    "id": 3524,
+    "question": "What is the name of Faust's beloved in the first part of Johann Wolfgang von Goethe's tragedy \"Faust\"?",
+    "option_1": "Gretchen (Margarete)",
+    "option_2": "Helen",
+    "option_3": "Lotte",
+    "option_4": "Iphigenia",
+    "correct_index": "Gretchen (Margarete)"
+  },
+  {
+    "id": 3525,
+    "question": "Which composer wrote the opera \"William Tell\" (1829), based on Friedrich Schiller's play of the same name?",
+    "option_1": "Gioachino Rossini",
+    "option_2": "Giuseppe Verdi",
+    "option_3": "Richard Wagner",
+    "option_4": "Vincenzo Bellini",
+    "correct_index": "Gioachino Rossini"
+  },
+  {
+    "id": 3526,
+    "question": "Which German author was awarded the Nobel Prize in Literature in 1929?",
+    "option_1": "Thomas Mann",
+    "option_2": "Hermann Hesse",
+    "option_3": "Heinrich Böll",
+    "option_4": "Günter Grass",
+    "correct_index": "Thomas Mann"
+  },
+  {
+    "id": 3527,
+    "question": "For which of his novels was Thomas Mann chiefly awarded the Nobel Prize in Literature in 1929?",
+    "option_1": "\"Buddenbrooks\"",
+    "option_2": "\"The Magic Mountain\"",
+    "option_3": "\"Death in Venice\"",
+    "option_4": "\"Doctor Faustus\"",
+    "correct_index": "\"Buddenbrooks\""
+  },
+  {
+    "id": 3528,
+    "question": "Which German playwright wrote the play \"Life of Galileo\"?",
+    "option_1": "Bertolt Brecht",
+    "option_2": "Gerhart Hauptmann",
+    "option_3": "Friedrich Dürrenmatt",
+    "option_4": "Heiner Müller",
+    "correct_index": "Bertolt Brecht"
+  },
+  {
+    "id": 3529,
+    "question": "Which German author was awarded the Nobel Prize in Literature in 1999?",
+    "option_1": "Günter Grass",
+    "option_2": "Heinrich Böll",
+    "option_3": "Herta Müller",
+    "option_4": "Thomas Mann",
+    "correct_index": "Günter Grass"
+  },
+  {
+    "id": 3530,
+    "question": "Which German author wrote the unfinished play \"Woyzeck\"?",
+    "option_1": "Georg Büchner",
+    "option_2": "Friedrich Schiller",
+    "option_3": "Heinrich von Kleist",
+    "option_4": "Gotthold Ephraim Lessing",
+    "correct_index": "Georg Büchner"
+  },
+  {
+    "id": 3531,
+    "question": "Which German author was awarded the Nobel Prize in Literature in 1972?",
+    "option_1": "Heinrich Böll",
+    "option_2": "Günter Grass",
+    "option_3": "Thomas Mann",
+    "option_4": "Hermann Hesse",
+    "correct_index": "Heinrich Böll"
+  },
+  {
+    "id": 3532,
+    "question": "The title of Ernest Hemingway's novel \"For Whom the Bell Tolls\" comes from a text by which author?",
+    "option_1": "John Donne",
+    "option_2": "William Shakespeare",
+    "option_3": "John Milton",
+    "option_4": "William Blake",
+    "correct_index": "John Donne"
+  },
+  {
+    "id": 3533,
+    "question": "The title of Aldous Huxley's novel \"Brave New World\" comes from which play by William Shakespeare?",
+    "option_1": "\"Hamlet\"",
+    "option_2": "\"The Tempest\"",
+    "option_3": "\"King Lear\"",
+    "option_4": "\"A Midsummer Night's Dream\"",
+    "correct_index": "\"The Tempest\""
+  },
+  {
+    "id": 3534,
+    "question": "The title of William Faulkner's novel \"The Sound and the Fury\" comes from a soliloquy by which of William Shakespeare's characters?",
+    "option_1": "Macbeth",
+    "option_2": "King Lear",
+    "option_3": "Othello",
+    "option_4": "Hamlet",
+    "correct_index": "Macbeth"
+  },
+  {
+    "id": 3535,
+    "question": "Where does the title of Umberto Eco's novel \"The Name of the Rose\" come from?",
+    "option_1": "From a lost book by Aristotle",
+    "option_2": "From the abbey's rose garden",
+    "option_3": "From the Latin line that closes the book",
+    "option_4": "From the name of the girl Adso falls in love with",
+    "correct_index": "From the Latin line that closes the book"
+  },
+  {
+    "id": 3536,
+    "question": "The title of John Steinbeck's novella \"Of Mice and Men\" comes from a poem by which poet?",
+    "option_1": "William Wordsworth",
+    "option_2": "Lord Byron",
+    "option_3": "Robert Burns",
+    "option_4": "Walt Whitman",
+    "correct_index": "Robert Burns"
+  },
+  {
+    "id": 3537,
+    "question": "The title of John Steinbeck's novel \"East of Eden\" comes from which biblical story?",
+    "option_1": "The Tower of Babel",
+    "option_2": "Noah and the Flood",
+    "option_3": "Joseph and his brothers",
+    "option_4": "Cain and Abel",
+    "correct_index": "Cain and Abel"
+  },
+  {
+    "id": 3538,
+    "question": "The title of F. Scott Fitzgerald's novel \"Tender Is the Night\" comes from which poem?",
+    "option_1": "Percy Bysshe Shelley's \"Ode to the West Wind\"",
+    "option_2": "John Keats's \"Ode to a Nightingale\"",
+    "option_3": "Edgar Allan Poe's \"The Raven\"",
+    "option_4": "T. S. Eliot's \"The Waste Land\"",
+    "correct_index": "John Keats's \"Ode to a Nightingale\""
+  },
+  {
+    "id": 3539,
+    "question": "Complete the title of Apuleius's novel: \"The Golden ___\"",
+    "option_1": "Raven",
+    "option_2": "Bull",
+    "option_3": "Wolf",
+    "option_4": "Ass",
+    "correct_index": "Ass"
+  },
+  {
+    "id": 3540,
+    "question": "Complete the title of Italo Calvino's novel: \"If on a Winter's Night a ___\"",
+    "option_1": "Reader",
+    "option_2": "Stranger",
+    "option_3": "Poet",
+    "option_4": "Traveller",
+    "correct_index": "Traveller"
+  },
+  {
+    "id": 3541,
+    "question": "Complete the title of Marguerite Yourcenar's novel: \"Memoirs of ___\"",
+    "option_1": "Augustus",
+    "option_2": "Hadrian",
+    "option_3": "Nero",
+    "option_4": "Trajan",
+    "correct_index": "Hadrian"
+  },
+  {
+    "id": 3559,
+    "question": "What profession did Arthur Conan Doyle, the creator of Sherlock Holmes, practise before devoting himself to writing?",
+    "option_1": "Doctor",
+    "option_2": "Lawyer",
+    "option_3": "Police officer",
+    "option_4": "Teacher",
+    "correct_index": "Doctor"
+  },
+  {
+    "id": 3560,
+    "question": "In which country is Finca Vigía, the house where Ernest Hemingway lived for about 20 years?",
+    "option_1": "Cuba",
+    "option_2": "Mexico",
+    "option_3": "Spain",
+    "option_4": "Kenya",
+    "correct_index": "Cuba"
+  },
+  {
+    "id": 3561,
+    "question": "What kind of organisation did Franz Kafka work for for 14 years, alongside his writing?",
+    "option_1": "A bank",
+    "option_2": "An insurance institute for workers' accidents",
+    "option_3": "A newspaper",
+    "option_4": "A post office",
+    "correct_index": "An insurance institute for workers' accidents"
+  },
+  {
+    "id": 3562,
+    "question": "On which island did Victor Hugo buy a house and live in exile for 15 years?",
+    "option_1": "Corsica",
+    "option_2": "Malta",
+    "option_3": "Sicily",
+    "option_4": "Guernsey",
+    "correct_index": "Guernsey"
+  },
+  {
+    "id": 3563,
+    "question": "What was the profession of Agatha Christie's second husband, Max Mallowan?",
+    "option_1": "Actor",
+    "option_2": "Archaeologist",
+    "option_3": "Police officer",
+    "option_4": "Pilot",
+    "correct_index": "Archaeologist"
+  },
+  {
+    "id": 3564,
+    "question": "On which Pacific islands did Robert Louis Stevenson spend his last years and die, in 1894?",
+    "option_1": "Samoa",
+    "option_2": "Tahiti",
+    "option_3": "Hawaii",
+    "option_4": "Fiji",
+    "correct_index": "Samoa"
+  },
+  {
+    "id": 3565,
+    "question": "In which city did James Joyce die, in 1941?",
+    "option_1": "Dublin",
+    "option_2": "Paris",
+    "option_3": "Trieste",
+    "option_4": "Zurich",
+    "correct_index": "Zurich"
+  },
+  {
+    "id": 3566,
+    "question": "In which Crimean city did Anton Chekhov build the \"White Dacha\", where he lived from 1899?",
+    "option_1": "Sevastopol",
+    "option_2": "Yalta",
+    "option_3": "Odessa",
+    "option_4": "Simferopol",
+    "correct_index": "Yalta"
+  },
+  {
+    "id": 3567,
+    "question": "Which German author wrote the psychological thriller \"The Package\"?",
+    "option_1": "Stephen King",
+    "option_2": "Sebastian Fitzek",
+    "option_3": "Dan Brown",
+    "option_4": "John Grisham",
+    "correct_index": "Sebastian Fitzek"
+  },
+  {
+    "id": 3568,
+    "question": "What is the profession of Viktor Larenz, the father searching for his missing daughter in Sebastian Fitzek's novel \"Therapy\"?",
+    "option_1": "Psychiatrist",
+    "option_2": "Police officer",
+    "option_3": "Lawyer",
+    "option_4": "Journalist",
+    "correct_index": "Psychiatrist"
+  },
+  {
+    "id": 3569,
+    "question": "According to Sebastian Fitzek himself, where did he get the idea for his first novel, \"Therapy\"?",
+    "option_1": "In a doctor's waiting room",
+    "option_2": "On a train journey",
+    "option_3": "In a nightclub",
+    "option_4": "At a trial he attended",
+    "correct_index": "In a doctor's waiting room"
+  },
+  {
+    "id": 3570,
+    "question": "On which platform was the TV series (2023) based on Sebastian Fitzek's novel \"Therapy\" released?",
+    "option_1": "Netflix",
+    "option_2": "Amazon Prime Video",
+    "option_3": "HBO",
+    "option_4": "Disney+",
+    "correct_index": "Amazon Prime Video"
+  },
+  {
+    "id": 3571,
+    "question": "Which American author wrote the thriller \"Pieces of Her\"?",
+    "option_1": "Karin Slaughter",
+    "option_2": "Agatha Christie",
+    "option_3": "Jane Austen",
+    "option_4": "Margaret Atwood",
+    "correct_index": "Karin Slaughter"
+  },
+  {
+    "id": 3572,
+    "question": "Which actress played the mother, Laura Oliver, in the Netflix series (2022) based on Karin Slaughter's novel \"Pieces of Her\"?",
+    "option_1": "Nicole Kidman",
+    "option_2": "Toni Collette",
+    "option_3": "Reese Witherspoon",
+    "option_4": "Kate Winslet",
+    "correct_index": "Toni Collette"
+  },
+  {
+    "id": 3573,
+    "question": "In which US state does special agent Will Trent, the hero of a series of novels by Karin Slaughter, operate?",
+    "option_1": "Georgia",
+    "option_2": "California",
+    "option_3": "Texas",
+    "option_4": "Alaska",
+    "correct_index": "Georgia"
+  },
+  {
+    "id": 3574,
+    "question": "With which streaming platform did Harlan Coben sign a multi-year deal in 2018 to adapt his books into series?",
+    "option_1": "Netflix",
+    "option_2": "Spotify",
+    "option_3": "YouTube",
+    "option_4": "Twitch",
+    "correct_index": "Netflix"
+  },
+  {
+    "id": 3575,
+    "question": "What is the profession of Myron Bolitar, the hero of Harlan Coben's first series of novels?",
+    "option_1": "Sports agent",
+    "option_2": "Private detective",
+    "option_3": "Medical examiner",
+    "option_4": "Journalist",
+    "correct_index": "Sports agent"
+  },
+  {
+    "id": 3576,
+    "question": "In which US state was Harlan Coben born, where he still lives and where many of his thrillers are set?",
+    "option_1": "New Jersey",
+    "option_2": "Florida",
+    "option_3": "Hawaii",
+    "option_4": "Nevada",
+    "correct_index": "New Jersey"
+  },
+  {
+    "id": 3577,
+    "question": "Which author created the detective Harry Bosch of the Los Angeles Police Department?",
+    "option_1": "Michael Connelly",
+    "option_2": "Ernest Hemingway",
+    "option_3": "Mark Twain",
+    "option_4": "Herman Melville",
+    "correct_index": "Michael Connelly"
+  },
+  {
+    "id": 3578,
+    "question": "After which painter is Michael Connelly's detective Harry Bosch named, his real first name being Hieronymus?",
+    "option_1": "Hieronymus Bosch",
+    "option_2": "Pieter Bruegel",
+    "option_3": "Rembrandt",
+    "option_4": "Caravaggio",
+    "correct_index": "Hieronymus Bosch"
+  },
+  {
+    "id": 3579,
+    "question": "What did Michael Connelly do before becoming a crime novelist?",
+    "option_1": "Crime reporter",
+    "option_2": "Police officer",
+    "option_3": "Criminal defence lawyer",
+    "option_4": "Medical examiner",
+    "correct_index": "Crime reporter"
+  },
+  {
+    "id": 3580,
+    "question": "What is the name of the lawyer-hero of Michael Connelly's novel \"The Lincoln Lawyer\"?",
+    "option_1": "Mickey Haller",
+    "option_2": "Harry Bosch",
+    "option_3": "Jack Reacher",
+    "option_4": "Myron Bolitar",
+    "correct_index": "Mickey Haller"
+  },
+  {
+    "id": 3581,
+    "question": "Which author created Jack Reacher, the loner hero who drifts across the USA?",
+    "option_1": "Lee Child",
+    "option_2": "Charles Dickens",
+    "option_3": "Victor Hugo",
+    "option_4": "Jules Verne",
+    "correct_index": "Lee Child"
+  },
+  {
+    "id": 3582,
+    "question": "What is the real name of the British author who writes under the pen name Lee Child?",
+    "option_1": "James Grant",
+    "option_2": "John Smith",
+    "option_3": "James Patterson",
+    "option_4": "John le Carré",
+    "correct_index": "James Grant"
+  },
+  {
+    "id": 3583,
+    "question": "What was Jack Reacher, Lee Child's hero, before he became a lone drifter?",
+    "option_1": "A military police officer",
+    "option_2": "An FBI agent",
+    "option_3": "A firefighter",
+    "option_4": "An Air Force pilot",
+    "correct_index": "A military police officer"
+  },
+  {
+    "id": 3584,
+    "question": "Which author wrote the psychological thriller \"The Housemaid\", whose heroine is the maid Millie?",
+    "option_1": "Freida McFadden",
+    "option_2": "Emily Brontë",
+    "option_3": "Virginia Woolf",
+    "option_4": "Louisa May Alcott",
+    "correct_index": "Freida McFadden"
+  },
+  {
+    "id": 3585,
+    "question": "Where has Millie, the heroine of Freida McFadden's novel \"The Housemaid\", spent the last ten years before taking a job as a maid?",
+    "option_1": "In prison",
+    "option_2": "In a convent",
+    "option_3": "In an orphanage",
+    "option_4": "Abroad",
+    "correct_index": "In prison"
+  },
+  {
+    "id": 3586,
+    "question": "What profession does Freida McFadden, author of the novel \"The Housemaid\", practise alongside her writing?",
+    "option_1": "Doctor",
+    "option_2": "Lawyer",
+    "option_3": "Police officer",
+    "option_4": "Teacher",
+    "correct_index": "Doctor"
+  },
+  {
+    "id": 3587,
+    "question": "Who wrote the psychological thriller \"The Girl on the Train\" (2015)?",
+    "option_1": "Paula Hawkins",
+    "option_2": "Jane Austen",
+    "option_3": "Mary Shelley",
+    "option_4": "Harper Lee",
+    "correct_index": "Paula Hawkins"
+  },
+  {
+    "id": 3588,
+    "question": "Which actress played Rachel, the heroine of Paula Hawkins's novel \"The Girl on the Train\", in the 2016 film?",
+    "option_1": "Emily Blunt",
+    "option_2": "Keira Knightley",
+    "option_3": "Scarlett Johansson",
+    "option_4": "Anne Hathaway",
+    "correct_index": "Emily Blunt"
+  },
+  {
+    "id": 3589,
+    "question": "In which country was Paula Hawkins, author of the novel \"The Girl on the Train\", born and raised?",
+    "option_1": "Zimbabwe",
+    "option_2": "Ireland",
+    "option_3": "Canada",
+    "option_4": "New Zealand",
+    "correct_index": "Zimbabwe"
+  },
+  {
+    "id": 3590,
+    "question": "Which director made the 2014 film adaptation of Gillian Flynn's novel \"Gone Girl\"?",
+    "option_1": "David Fincher",
+    "option_2": "Steven Spielberg",
+    "option_3": "Christopher Nolan",
+    "option_4": "Quentin Tarantino",
+    "correct_index": "David Fincher"
+  },
+  {
+    "id": 3591,
+    "question": "What job did Gillian Flynn do for years before becoming a thriller writer?",
+    "option_1": "TV critic for a magazine",
+    "option_2": "Police officer",
+    "option_3": "Judge",
+    "option_4": "Nurse",
+    "correct_index": "TV critic for a magazine"
+  },
+  {
+    "id": 3742,
+    "question": "What happened to Miguel de Cervantes at the Battle of Lepanto, in 1571?",
+    "option_1": "He lost an eye",
+    "option_2": "He lost the use of his left hand",
+    "option_3": "He was wounded in the leg and limped for the rest of his life",
+    "option_4": "He was promoted to admiral",
+    "correct_index": "He lost the use of his left hand"
+  },
+  {
+    "id": 3743,
+    "question": "Which scientific passion led Vladimir Nabokov to work at Harvard's Museum of Comparative Zoology?",
+    "option_1": "Birds",
+    "option_2": "Minerals",
+    "option_3": "Butterflies",
+    "option_4": "Stars",
+    "correct_index": "Butterflies"
+  },
+  {
+    "id": 3744,
+    "question": "In which war was George Orwell shot in the throat?",
+    "option_1": "World War I",
+    "option_2": "World War II",
+    "option_3": "The Korean War",
+    "option_4": "The Spanish Civil War",
+    "correct_index": "The Spanish Civil War"
+  },
+  {
+    "id": 3745,
+    "question": "Which gold rush did Jack London take part in, in 1897?",
+    "option_1": "The California Gold Rush",
+    "option_2": "The Klondike Gold Rush",
+    "option_3": "The Australian Gold Rush",
+    "option_4": "The South African Gold Rush",
+    "correct_index": "The Klondike Gold Rush"
+  },
+  {
+    "id": 3746,
+    "question": "What was the profession of Antoine de Saint-Exupéry, author of \"The Little Prince\"?",
+    "option_1": "Doctor",
+    "option_2": "Teacher",
+    "option_3": "Sailor",
+    "option_4": "Pilot",
+    "correct_index": "Pilot"
+  },
+  {
+    "id": 3747,
+    "question": "Where did Ian Fleming, the creator of James Bond, serve during World War II?",
+    "option_1": "In Naval Intelligence",
+    "option_2": "In the Royal Air Force, as a pilot",
+    "option_3": "In the infantry, in North Africa",
+    "option_4": "At the Foreign Office, as a diplomat",
+    "correct_index": "In Naval Intelligence"
+  },
+  {
+    "id": 3748,
+    "question": "In which Napoleonic campaign did Stendhal take part, in 1812?",
+    "option_1": "The Spanish campaign",
+    "option_2": "The Portuguese campaign",
+    "option_3": "The Russian campaign",
+    "option_4": "The Italian campaign",
+    "correct_index": "The Russian campaign"
+  },
+  {
+    "id": 3749,
+    "question": "Which hobby did Lewis Carroll pursue for more than twenty years?",
+    "option_1": "Mountaineering",
+    "option_2": "Photography",
+    "option_3": "Oil painting",
+    "option_4": "Stamp collecting",
+    "correct_index": "Photography"
+  },
+  {
+    "id": 3750,
+    "question": "What did Marcel Proust line the walls of his bedroom with, to keep out the noise?",
+    "option_1": "Velvet",
+    "option_2": "Lead",
+    "option_3": "Cedar wood",
+    "option_4": "Cork",
+    "correct_index": "Cork"
+  },
+  {
+    "id": 3751,
+    "question": "What colour is the only surviving dress of Emily Dickinson?",
+    "option_1": "Black",
+    "option_2": "White",
+    "option_3": "Blue",
+    "option_4": "Red",
+    "correct_index": "White"
+  },
+  {
+    "id": 3752,
+    "question": "Which Hollywood actress did Erich Maria Remarque marry in 1958?",
+    "option_1": "Rita Hayworth",
+    "option_2": "Ingrid Bergman",
+    "option_3": "Lauren Bacall",
+    "option_4": "Paulette Goddard",
+    "correct_index": "Paulette Goddard"
+  },
+  {
+    "id": 3753,
+    "question": "What profession did Joseph Conrad practise for about twenty years before devoting himself to literature?",
+    "option_1": "Lawyer",
+    "option_2": "Soldier",
+    "option_3": "Sailor",
+    "option_4": "Journalist",
+    "correct_index": "Sailor"
+  },
+  {
+    "id": 3754,
+    "question": "What role did W. Somerset Maugham play in World War I, in Switzerland and in the Russia of 1917?",
+    "option_1": "Agent of the British secret service",
+    "option_2": "War correspondent",
+    "option_3": "Diplomat at the British embassy",
+    "option_4": "Artillery officer",
+    "correct_index": "Agent of the British secret service"
   }
 ]
