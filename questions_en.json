@@ -21805,5 +21805,2633 @@
     "option_3": "Diplomat at the British embassy",
     "option_4": "Artillery officer",
     "correct_index": "Agent of the British secret service"
+  },
+  {
+    "id": 3759,
+    "question": "How many times did Ernest Hemingway marry?",
+    "option_1": "Twice",
+    "option_2": "Three times",
+    "option_3": "Four times",
+    "option_4": "Once",
+    "correct_index": "Four times"
+  },
+  {
+    "id": 3760,
+    "question": "Who was Virginia Woolf's husband?",
+    "option_1": "Leonard Woolf",
+    "option_2": "Ted Hughes",
+    "option_3": "James Joyce",
+    "option_4": "Aldous Huxley",
+    "correct_index": "Leonard Woolf"
+  },
+  {
+    "id": 3761,
+    "question": "Who was James Joyce's partner and later wife?",
+    "option_1": "Nora Barnacle",
+    "option_2": "Zelda Fitzgerald",
+    "option_3": "Vivienne Haigh-Wood",
+    "option_4": "Harriet Weaver",
+    "correct_index": "Nora Barnacle"
+  },
+  {
+    "id": 3762,
+    "question": "Who was Leo Tolstoy's wife?",
+    "option_1": "Anna Snitkina",
+    "option_2": "Sophia Behrs",
+    "option_3": "Polina Suslova",
+    "option_4": "Alexandra Kollontai",
+    "correct_index": "Sophia Behrs"
+  },
+  {
+    "id": 3763,
+    "question": "Which French writer was imprisoned many times for scandalous behaviour and wrote part of his work in prison?",
+    "option_1": "The Marquis de Sade",
+    "option_2": "Voltaire",
+    "option_3": "Jean-Jacques Rousseau",
+    "option_4": "Stendhal",
+    "correct_index": "The Marquis de Sade"
+  },
+  {
+    "id": 3764,
+    "question": "Where was Ovid exiled by Emperor Augustus?",
+    "option_1": "To Sicily",
+    "option_2": "To Athens",
+    "option_3": "To Tomis",
+    "option_4": "To Alexandria",
+    "correct_index": "To Tomis"
+  },
+  {
+    "id": 3765,
+    "question": "Which woman inspired Dante Alighieri and is a central figure in the «Divine Comedy»?",
+    "option_1": "Laura",
+    "option_2": "Beatrice",
+    "option_3": "Francesca",
+    "option_4": "Cleis",
+    "correct_index": "Beatrice"
+  },
+  {
+    "id": 3766,
+    "question": "Which woman did Francesco Petrarca love and dedicate most of his poems to?",
+    "option_1": "Beatrice",
+    "option_2": "Laura",
+    "option_3": "Héloïse",
+    "option_4": "Isolde",
+    "correct_index": "Laura"
+  },
+  {
+    "id": 3767,
+    "question": "Who was Voltaire's companion for about fifteen years?",
+    "option_1": "Madame de Pompadour",
+    "option_2": "Émilie du Châtelet",
+    "option_3": "Madame du Deffand",
+    "option_4": "Julie de Lespinasse",
+    "correct_index": "Émilie du Châtelet"
+  },
+  {
+    "id": 3768,
+    "question": "Who was Jean-Jacques Rousseau's companion, with whom he held a marriage ceremony without legal force in 1768?",
+    "option_1": "Émilie du Châtelet",
+    "option_2": "Thérèse Levasseur",
+    "option_3": "Madame de Warens",
+    "option_4": "Sophie d'Houdetot",
+    "correct_index": "Thérèse Levasseur"
+  },
+  {
+    "id": 3769,
+    "question": "Which woman was Franz Kafka engaged to twice, without ever marrying her?",
+    "option_1": "Milena Jesenská",
+    "option_2": "Felice Bauer",
+    "option_3": "Dora Diamant",
+    "option_4": "Julie Wohryzek",
+    "correct_index": "Felice Bauer"
+  },
+  {
+    "id": 3770,
+    "question": "Whose death, in 1905, deeply marked the life of Marcel Proust?",
+    "option_1": "His father's",
+    "option_2": "His mother's",
+    "option_3": "His brother's",
+    "option_4": "His wife's",
+    "correct_index": "His mother's"
+  },
+  {
+    "id": 3771,
+    "question": "Who was Oscar Wilde's wife?",
+    "option_1": "Constance Lloyd",
+    "option_2": "Florence Balcombe",
+    "option_3": "Lillie Langtry",
+    "option_4": "Ellen Terry",
+    "correct_index": "Constance Lloyd"
+  },
+  {
+    "id": 3772,
+    "question": "Who was Albert Camus's second wife?",
+    "option_1": "Simone de Beauvoir",
+    "option_2": "Francine Faure",
+    "option_3": "Maria Casarès",
+    "option_4": "Simone Hié",
+    "correct_index": "Francine Faure"
+  },
+  {
+    "id": 3773,
+    "question": "With which American writer did Simone de Beauvoir have a long love affair?",
+    "option_1": "Ernest Hemingway",
+    "option_2": "Nelson Algren",
+    "option_3": "F. Scott Fitzgerald",
+    "option_4": "William Faulkner",
+    "correct_index": "Nelson Algren"
+  },
+  {
+    "id": 3774,
+    "question": "Who was Jorge Luis Borges's second wife, whom he married a few months before his death?",
+    "option_1": "Elsa Astete",
+    "option_2": "María Kodama",
+    "option_3": "Norah Lange",
+    "option_4": "Victoria Ocampo",
+    "correct_index": "María Kodama"
+  },
+  {
+    "id": 3775,
+    "question": "Who was Gabriel García Márquez's wife?",
+    "option_1": "Mercedes Barcha",
+    "option_2": "Ángela Vicario",
+    "option_3": "Fermina Daza",
+    "option_4": "Amaranta Úrsula",
+    "correct_index": "Mercedes Barcha"
+  },
+  {
+    "id": 3776,
+    "question": "How many times did Pablo Neruda marry?",
+    "option_1": "Once",
+    "option_2": "Twice",
+    "option_3": "Three times",
+    "option_4": "Four times",
+    "correct_index": "Three times"
+  },
+  {
+    "id": 3777,
+    "question": "Who was Yukio Mishima's wife?",
+    "option_1": "Yoko Sugiyama",
+    "option_2": "Michiko Shoda",
+    "option_3": "Yoshiko Tsuruoka",
+    "option_4": "Noriko Hiraoka",
+    "correct_index": "Yoko Sugiyama"
+  },
+  {
+    "id": 3782,
+    "question": "Who was Charles Dickens's wife?",
+    "option_1": "Catherine Hogarth",
+    "option_2": "Ellen Ternan",
+    "option_3": "Mary Scott",
+    "option_4": "Georgina Hogarth",
+    "correct_index": "Catherine Hogarth"
+  },
+  {
+    "id": 3783,
+    "question": "Who was Gustave Flaubert's long-time lover and muse?",
+    "option_1": "Louise Colet",
+    "option_2": "George Sand",
+    "option_3": "Marie Dorval",
+    "option_4": "Juliette Drouet",
+    "correct_index": "Louise Colet"
+  },
+  {
+    "id": 3784,
+    "question": "Who was Anton Chekhov's wife?",
+    "option_1": "Olga Knipper",
+    "option_2": "Lika Mizinova",
+    "option_3": "Lidia Avilova",
+    "option_4": "Maria Chekhova",
+    "correct_index": "Olga Knipper"
+  },
+  {
+    "id": 3785,
+    "question": "Who was Miguel de Cervantes's wife?",
+    "option_1": "Catalina de Salazar",
+    "option_2": "Ana Franca",
+    "option_3": "Isabel de Saavedra",
+    "option_4": "Luisa de Cervantes",
+    "correct_index": "Catalina de Salazar"
+  },
+  {
+    "id": 3786,
+    "question": "Who was Johann Wolfgang von Goethe's companion, whom he married after 18 years of living together?",
+    "option_1": "Christiane Vulpius",
+    "option_2": "Charlotte von Stein",
+    "option_3": "Marianne von Willemer",
+    "option_4": "Ulrike von Levetzow",
+    "correct_index": "Christiane Vulpius"
+  },
+  {
+    "id": 3787,
+    "question": "Who was Thomas Mann's wife?",
+    "option_1": "Katia Pringsheim",
+    "option_2": "Erika Mann",
+    "option_3": "Elisabeth Mann",
+    "option_4": "Hedwig Dohm",
+    "correct_index": "Katia Pringsheim"
+  },
+  {
+    "id": 3788,
+    "question": "Who was George Orwell's first wife?",
+    "option_1": "Eileen O'Shaughnessy",
+    "option_2": "Sonia Brownell",
+    "option_3": "Brenda Salkeld",
+    "option_4": "Jacintha Buddicom",
+    "correct_index": "Eileen O'Shaughnessy"
+  },
+  {
+    "id": 3796,
+    "question": "Who wrote the novel «The Woman in White» (1860), considered one of the first mystery novels?",
+    "option_1": "Wilkie Collins",
+    "option_2": "Charles Dickens",
+    "option_3": "Thomas Hardy",
+    "option_4": "Anthony Trollope",
+    "correct_index": "Wilkie Collins"
+  },
+  {
+    "id": 3797,
+    "question": "In Daphne du Maurier's novel «Rebecca», how did Rebecca really die, according to her husband's confession?",
+    "option_1": "Maxim de Winter himself shot her",
+    "option_2": "She drowned when her boat sank",
+    "option_3": "She poisoned herself",
+    "option_4": "She fell from the cliffs of Manderley",
+    "correct_index": "Maxim de Winter himself shot her"
+  },
+  {
+    "id": 3798,
+    "question": "In Daphne du Maurier's novel «Rebecca», what does the doctor Rebecca visited on the day of her death reveal at the end?",
+    "option_1": "That she had incurable cancer",
+    "option_2": "That she was pregnant",
+    "option_3": "That she suffered from amnesia",
+    "option_4": "That she had a secret daughter",
+    "correct_index": "That she had incurable cancer"
+  },
+  {
+    "id": 3799,
+    "question": "In Umberto Eco's novel «The Name of the Rose», which lost book is hidden in the abbey library and causes the murders?",
+    "option_1": "The second book of Aristotle's «Poetics», on comedy",
+    "option_2": "A lost work by Plato on love",
+    "option_3": "An apocryphal gospel",
+    "option_4": "A lost tragedy by Sophocles",
+    "correct_index": "The second book of Aristotle's «Poetics», on comedy"
+  },
+  {
+    "id": 3800,
+    "question": "Who is the narrator of Donna Tartt's novel «The Secret History»?",
+    "option_1": "Richard Papen",
+    "option_2": "Henry Winter",
+    "option_3": "Francis Abernathy",
+    "option_4": "Charles Macaulay",
+    "correct_index": "Richard Papen"
+  },
+  {
+    "id": 3801,
+    "question": "In Donna Tartt's novel «The Secret History», which friend do the members of the group kill, as revealed already in the prologue?",
+    "option_1": "Bunny Corcoran",
+    "option_2": "Henry Winter",
+    "option_3": "Richard Papen",
+    "option_4": "Professor Julian Morrow",
+    "correct_index": "Bunny Corcoran"
+  },
+  {
+    "id": 3803,
+    "question": "In Patrick Modiano's novel «Missing Person», what is the profession of the amnesiac hero Guy Roland, who is searching for who he once was?",
+    "option_1": "Private detective",
+    "option_2": "Journalist",
+    "option_3": "Doctor",
+    "option_4": "Photographer",
+    "correct_index": "Private detective"
+  },
+  {
+    "id": 3804,
+    "question": "In Mark Haddon's novel «The Curious Incident of the Dog in the Night-Time», who turns out to have killed the neighbour's dog?",
+    "option_1": "Christopher's father",
+    "option_2": "Mrs Shears",
+    "option_3": "Mr Shears",
+    "option_4": "Christopher's mother",
+    "correct_index": "Christopher's father"
+  },
+  {
+    "id": 3806,
+    "question": "Complete the title of Margaret Atwood's novel: «The ___'s Tale»",
+    "option_1": "Widow",
+    "option_2": "Teacher",
+    "option_3": "Handmaid",
+    "option_4": "Nurse",
+    "correct_index": "Handmaid"
+  },
+  {
+    "id": 3807,
+    "question": "Complete the title of Aldous Huxley's novel: «Brave ___ World»",
+    "option_1": "Lost",
+    "option_2": "Hidden",
+    "option_3": "Old",
+    "option_4": "New",
+    "correct_index": "New"
+  },
+  {
+    "id": 3808,
+    "question": "Complete the title of Suzanne Collins's novel: «The ___ Games»",
+    "option_1": "Honour",
+    "option_2": "Hunger",
+    "option_3": "Thirst",
+    "option_4": "Death",
+    "correct_index": "Hunger"
+  },
+  {
+    "id": 3809,
+    "question": "Complete the title of Anthony Burgess's novel: «A Clockwork ___»",
+    "option_1": "Lemon",
+    "option_2": "Apple",
+    "option_3": "Orange",
+    "option_4": "Clock",
+    "correct_index": "Orange"
+  },
+  {
+    "id": 3810,
+    "question": "Complete the title of George Orwell's novel: «___ Farm»",
+    "option_1": "Horse",
+    "option_2": "Animal",
+    "option_3": "Wolf",
+    "option_4": "Bird",
+    "correct_index": "Animal"
+  },
+  {
+    "id": 3811,
+    "question": "Complete the title of Kazuo Ishiguro's novel: «Never Let Me ___»",
+    "option_1": "Down",
+    "option_2": "Fall",
+    "option_3": "Go",
+    "option_4": "Cry",
+    "correct_index": "Go"
+  },
+  {
+    "id": 3812,
+    "question": "In which decade was George Orwell's novel «1984» (Nineteen Eighty-Four) published?",
+    "option_1": "The 1980s",
+    "option_2": "The 2000s",
+    "option_3": "The 1900s",
+    "option_4": "The 1940s",
+    "correct_index": "The 1940s"
+  },
+  {
+    "id": 3813,
+    "question": "In which decade was Cormac McCarthy's novel «The Road» published?",
+    "option_1": "The 1880s",
+    "option_2": "The 2000s",
+    "option_3": "The 1920s",
+    "option_4": "The 1950s",
+    "correct_index": "The 2000s"
+  },
+  {
+    "id": 3814,
+    "question": "In which decade was Ray Bradbury's novel «Fahrenheit 451» published?",
+    "option_1": "The 1890s",
+    "option_2": "The 1990s",
+    "option_3": "The 1950s",
+    "option_4": "The 2010s",
+    "correct_index": "The 1950s"
+  },
+  {
+    "id": 3815,
+    "question": "In which decade was Suzanne Collins's novel «The Hunger Games» published?",
+    "option_1": "The 1950s",
+    "option_2": "The 1880s",
+    "option_3": "The 1920s",
+    "option_4": "The 2000s",
+    "correct_index": "The 2000s"
+  },
+  {
+    "id": 3816,
+    "question": "In which decade was Anthony Burgess's novel «A Clockwork Orange» published?",
+    "option_1": "The 2010s",
+    "option_2": "The 1960s",
+    "option_3": "The 1890s",
+    "option_4": "The 1920s",
+    "correct_index": "The 1960s"
+  },
+  {
+    "id": 3818,
+    "question": "Complete the title of Lois Lowry's novel: «The ___»",
+    "option_1": "Keeper",
+    "option_2": "Seeker",
+    "option_3": "Giver",
+    "option_4": "Watcher",
+    "correct_index": "Giver"
+  },
+  {
+    "id": 3819,
+    "question": "Which of the following dystopian novels was published first?",
+    "option_1": "The Handmaid's Tale (Margaret Atwood)",
+    "option_2": "Blindness (José Saramago)",
+    "option_3": "The Giver (Lois Lowry)",
+    "option_4": "A Clockwork Orange (Anthony Burgess)",
+    "correct_index": "A Clockwork Orange (Anthony Burgess)"
+  },
+  {
+    "id": 3820,
+    "question": "How many years after Margaret Atwood's novel «The Handmaid's Tale» (1985) was its sequel, the novel «The Testaments», published?",
+    "option_1": "34 years",
+    "option_2": "25 years",
+    "option_3": "15 years",
+    "option_4": "20 years",
+    "correct_index": "34 years"
+  },
+  {
+    "id": 3821,
+    "question": "Complete the title of Margaret Atwood's novel: «Oryx and ___»",
+    "option_1": "Amanda",
+    "option_2": "Crake",
+    "option_3": "Jimmy",
+    "option_4": "Glenn",
+    "correct_index": "Crake"
+  },
+  {
+    "id": 3822,
+    "question": "In which year was Jack London's dystopian novel «The Iron Heel» published?",
+    "option_1": "1921",
+    "option_2": "1908",
+    "option_3": "1886",
+    "option_4": "1932",
+    "correct_index": "1908"
+  },
+  {
+    "id": 3823,
+    "question": "In which language was Yevgeny Zamyatin's novel «We» first published, in 1924?",
+    "option_1": "German",
+    "option_2": "Russian",
+    "option_3": "French",
+    "option_4": "English",
+    "correct_index": "English"
+  },
+  {
+    "id": 3824,
+    "question": "Complete the title of William Golding's novel: «Lord of the ___»",
+    "option_1": "Eagles",
+    "option_2": "Flies",
+    "option_3": "Snakes",
+    "option_4": "Crows",
+    "correct_index": "Flies"
+  },
+  {
+    "id": 3825,
+    "question": "Complete the title of Philip K. Dick's novel: «The Man in the High ___»",
+    "option_1": "Tower",
+    "option_2": "Mountain",
+    "option_3": "Castle",
+    "option_4": "Tree",
+    "correct_index": "Castle"
+  },
+  {
+    "id": 3826,
+    "question": "Complete the title of Kazuo Ishiguro's novel: «Klara and the ___»",
+    "option_1": "Wind",
+    "option_2": "Mirror",
+    "option_3": "Sun",
+    "option_4": "Sky",
+    "correct_index": "Sun"
+  },
+  {
+    "id": 3827,
+    "question": "In which decade was Emily St. John Mandel's novel «Station Eleven» published?",
+    "option_1": "The 1880s",
+    "option_2": "The 1950s",
+    "option_3": "The 1920s",
+    "option_4": "The 2010s",
+    "correct_index": "The 2010s"
+  },
+  {
+    "id": 3828,
+    "question": "In which decade was William Golding's novel «Lord of the Flies» published?",
+    "option_1": "The 1890s",
+    "option_2": "The 1950s",
+    "option_3": "The 1990s",
+    "option_4": "The 2010s",
+    "correct_index": "The 1950s"
+  },
+  {
+    "id": 3829,
+    "question": "In which decade was Margaret Atwood's novel «The Testaments» published?",
+    "option_1": "The 1950s",
+    "option_2": "The 1880s",
+    "option_3": "The 1920s",
+    "option_4": "The 2010s",
+    "correct_index": "The 2010s"
+  },
+  {
+    "id": 3830,
+    "question": "In which decade was Lois Lowry's novel «The Giver» published?",
+    "option_1": "The 1880s",
+    "option_2": "The 1920s",
+    "option_3": "The 1950s",
+    "option_4": "The 1990s",
+    "correct_index": "The 1990s"
+  },
+  {
+    "id": 3831,
+    "question": "In which decade was Kazuo Ishiguro's novel «Never Let Me Go» published?",
+    "option_1": "The 1950s",
+    "option_2": "The 2000s",
+    "option_3": "The 1880s",
+    "option_4": "The 1920s",
+    "correct_index": "The 2000s"
+  },
+  {
+    "id": 3832,
+    "question": "In which decade was Philip K. Dick's novel «The Man in the High Castle» published?",
+    "option_1": "The 1920s",
+    "option_2": "The 1960s",
+    "option_3": "The 1890s",
+    "option_4": "The 2000s",
+    "correct_index": "The 1960s"
+  },
+  {
+    "id": 3833,
+    "question": "In which decade was José Saramago's novel «Blindness» published?",
+    "option_1": "The 1870s",
+    "option_2": "The 1990s",
+    "option_3": "The 1900s",
+    "option_4": "The 1950s",
+    "correct_index": "The 1990s"
+  },
+  {
+    "id": 3834,
+    "question": "In which decade was Suzanne Collins's novel «The Ballad of Songbirds and Snakes» published?",
+    "option_1": "The 1960s",
+    "option_2": "The 2020s",
+    "option_3": "The 1920s",
+    "option_4": "The 1880s",
+    "correct_index": "The 2020s"
+  },
+  {
+    "id": 3835,
+    "question": "Complete the title of Suzanne Collins's novel: «The Ballad of Songbirds and ___»",
+    "option_1": "Eagles",
+    "option_2": "Snakes",
+    "option_3": "Wolves",
+    "option_4": "Crows",
+    "correct_index": "Snakes"
+  },
+  {
+    "id": 3836,
+    "question": "Complete the title of the third book in Suzanne Collins's «Hunger Games» trilogy: «___»",
+    "option_1": "Goldfinch",
+    "option_2": "Jabberjay",
+    "option_3": "Mockingjay",
+    "option_4": "Songbird",
+    "correct_index": "Mockingjay"
+  },
+  {
+    "id": 3837,
+    "question": "How many years after the novel «The Hunger Games» (2008) was its prequel, «The Ballad of Songbirds and Snakes», by Suzanne Collins, published?",
+    "option_1": "8 years",
+    "option_2": "15 years",
+    "option_3": "5 years",
+    "option_4": "12 years",
+    "correct_index": "12 years"
+  },
+  {
+    "id": 3838,
+    "question": "In which year was George Orwell's novel «Animal Farm» published?",
+    "option_1": "1938",
+    "option_2": "1952",
+    "option_3": "1949",
+    "option_4": "1945",
+    "correct_index": "1945"
+  },
+  {
+    "id": 3839,
+    "question": "Under which title did George Orwell originally intend to publish the novel «1984»?",
+    "option_1": "«Newspeak»",
+    "option_2": "«The Ministry of Truth»",
+    "option_3": "«The Last Man in Europe»",
+    "option_4": "«Big Brother»",
+    "correct_index": "«The Last Man in Europe»"
+  },
+  {
+    "id": 3840,
+    "question": "Under which title was Ray Bradbury's novella, later expanded into the novel «Fahrenheit 451», published in Galaxy Science Fiction magazine in 1951?",
+    "option_1": "«The Keeper of the Fire»",
+    "option_2": "«The Last Library»",
+    "option_3": "«The Fireman»",
+    "option_4": "«The City Without Books»",
+    "correct_index": "«The Fireman»"
+  },
+  {
+    "id": 3841,
+    "question": "What subtitle did the first edition (1945) of George Orwell's novel «Animal Farm» carry?",
+    "option_1": "«A Satire»",
+    "option_2": "«A Fairy Story»",
+    "option_3": "«An Allegory»",
+    "option_4": "«A Chronicle»",
+    "correct_index": "«A Fairy Story»"
+  },
+  {
+    "id": 3877,
+    "question": "Which woman guides Dante Alighieri through Paradise in the epic «Divine Comedy»?",
+    "option_1": "Beatrice",
+    "option_2": "Cleopatra",
+    "option_3": "Helen of Troy",
+    "option_4": "Penelope",
+    "correct_index": "Beatrice"
+  },
+  {
+    "id": 3878,
+    "question": "In which city was Dante Alighieri, the poet of the epic «Divine Comedy», born?",
+    "option_1": "Florence",
+    "option_2": "London",
+    "option_3": "Madrid",
+    "option_4": "Berlin",
+    "correct_index": "Florence"
+  },
+  {
+    "id": 3879,
+    "question": "In which city did Dante Alighieri die in 1321, exiled from his homeland?",
+    "option_1": "Ravenna",
+    "option_2": "Florence",
+    "option_3": "Rome",
+    "option_4": "Venice",
+    "correct_index": "Ravenna"
+  },
+  {
+    "id": 3880,
+    "question": "Why was Dante Alighieri exiled from Florence in 1301?",
+    "option_1": "Because of the political conflict between the White and the Black Guelphs",
+    "option_2": "Because the «Divine Comedy» was banned by the Church",
+    "option_3": "Because he was accused of witchcraft",
+    "option_4": "Because of debts",
+    "correct_index": "Because of the political conflict between the White and the Black Guelphs"
+  },
+  {
+    "id": 3881,
+    "question": "Which of the following is **NOT** one of the three parts of Dante Alighieri's epic «Divine Comedy»?",
+    "option_1": "Apocalypse",
+    "option_2": "Inferno",
+    "option_3": "Purgatorio",
+    "option_4": "Paradiso",
+    "correct_index": "Apocalypse"
+  },
+  {
+    "id": 3882,
+    "question": "In Dante Alighieri's epic «Divine Comedy», which of the following is one of the three traitors eternally chewed by Lucifer at the centre of Hell?",
+    "option_1": "Judas",
+    "option_2": "Pontius Pilate",
+    "option_3": "Nero",
+    "option_4": "Herod",
+    "correct_index": "Judas"
+  },
+  {
+    "id": 3883,
+    "question": "In Dante Alighieri's epic «Divine Comedy», in which circle of Hell does the poet meet the lovers Francesca and Paolo?",
+    "option_1": "The circle of the lustful",
+    "option_2": "The circle of the gluttonous",
+    "option_3": "The circle of the avaricious",
+    "option_4": "The circle of the heretics",
+    "correct_index": "The circle of the lustful"
+  },
+  {
+    "id": 3884,
+    "question": "Which Homeric hero does Dante Alighieri meet in Hell, in the epic «Divine Comedy», recounting his last voyage?",
+    "option_1": "Odysseus (Ulysses)",
+    "option_2": "Achilles",
+    "option_3": "Hector",
+    "option_4": "Agamemnon",
+    "correct_index": "Odysseus (Ulysses)"
+  },
+  {
+    "id": 3885,
+    "question": "Which stanza form, with tercets rhyming in a chain (ABA BCB CDC…), does Dante Alighieri use in the epic «Divine Comedy»?",
+    "option_1": "Terza rima",
+    "option_2": "The sonnet",
+    "option_3": "The Spenserian stanza",
+    "option_4": "Free verse",
+    "correct_index": "Terza rima"
+  },
+  {
+    "id": 3886,
+    "question": "How does Dante Alighieri depict Purgatory in the epic «Divine Comedy»?",
+    "option_1": "As a mountain on an island in the Southern Hemisphere",
+    "option_2": "As an underground cave",
+    "option_3": "As a walled city",
+    "option_4": "As an endless forest",
+    "correct_index": "As a mountain on an island in the Southern Hemisphere"
+  },
+  {
+    "id": 3887,
+    "question": "In which language did Dante Alighieri write the epic «Divine Comedy», at a time when serious works were usually written in Latin?",
+    "option_1": "The Italian (Tuscan) vernacular",
+    "option_2": "Latin",
+    "option_3": "Ancient Greek",
+    "option_4": "Provençal",
+    "correct_index": "The Italian (Tuscan) vernacular"
+  },
+  {
+    "id": 3888,
+    "question": "Dante Alighieri called his work simply «Comedy». Which writer added the adjective «Divine»?",
+    "option_1": "Giovanni Boccaccio",
+    "option_2": "Francesco Petrarca",
+    "option_3": "Niccolò Machiavelli",
+    "option_4": "Ludovico Ariosto",
+    "correct_index": "Giovanni Boccaccio"
+  },
+  {
+    "id": 3889,
+    "question": "In which era did Dante Alighieri, the poet of the epic «Divine Comedy», live?",
+    "option_1": "The 13th–14th century",
+    "option_2": "The 5th century BC",
+    "option_3": "The 19th century",
+    "option_4": "The 20th century",
+    "correct_index": "The 13th–14th century"
+  },
+  {
+    "id": 3890,
+    "question": "Who wrote the short story collection «The Decameron»?",
+    "option_1": "Giovanni Boccaccio",
+    "option_2": "Charles Dickens",
+    "option_3": "Victor Hugo",
+    "option_4": "Leo Tolstoy",
+    "correct_index": "Giovanni Boccaccio"
+  },
+  {
+    "id": 3891,
+    "question": "How many of the ten young narrators of Giovanni Boccaccio's «The Decameron» are women?",
+    "option_1": "Seven",
+    "option_2": "Five",
+    "option_3": "Three",
+    "option_4": "Ten",
+    "correct_index": "Seven"
+  },
+  {
+    "id": 3892,
+    "question": "Which Italian director adapted Giovanni Boccaccio's short story collection «The Decameron» for the cinema in 1971?",
+    "option_1": "Pier Paolo Pasolini",
+    "option_2": "Federico Fellini",
+    "option_3": "Sergio Leone",
+    "option_4": "Roberto Benigni",
+    "correct_index": "Pier Paolo Pasolini"
+  },
+  {
+    "id": 3893,
+    "question": "Which of the following works was **NOT** adapted for the screen in Pier Paolo Pasolini's «Trilogy of Life»?",
+    "option_1": "The Divine Comedy",
+    "option_2": "The Decameron",
+    "option_3": "The Canterbury Tales",
+    "option_4": "One Thousand and One Nights",
+    "correct_index": "The Divine Comedy"
+  },
+  {
+    "id": 3894,
+    "question": "Which woman inspired Francesco Petrarca's love poems?",
+    "option_1": "Laura",
+    "option_2": "Cleopatra",
+    "option_3": "Juliet",
+    "option_4": "Nausicaa",
+    "correct_index": "Laura"
+  },
+  {
+    "id": 3895,
+    "question": "In which city did Francesco Petrarca first see Laura, in a church, on 6 April 1327?",
+    "option_1": "Avignon",
+    "option_2": "Florence",
+    "option_3": "Rome",
+    "option_4": "Paris",
+    "correct_index": "Avignon"
+  },
+  {
+    "id": 3896,
+    "question": "What did Laura, Francesco Petrarca's muse, die of in 1348?",
+    "option_1": "The plague (the Black Death)",
+    "option_2": "A shipwreck",
+    "option_3": "A duel",
+    "option_4": "An earthquake",
+    "correct_index": "The plague (the Black Death)"
+  },
+  {
+    "id": 3897,
+    "question": "In how many medieval manuscripts has the epic «Beowulf» survived?",
+    "option_1": "Just one",
+    "option_2": "Two",
+    "option_3": "About ten",
+    "option_4": "More than fifty",
+    "correct_index": "Just one"
+  },
+  {
+    "id": 3898,
+    "question": "Which of the following does **NOT** belong to the «three crowns» (tre corone) of Italian literature?",
+    "option_1": "Ludovico Ariosto",
+    "option_2": "Dante Alighieri",
+    "option_3": "Francesco Petrarca",
+    "option_4": "Giovanni Boccaccio",
+    "correct_index": "Ludovico Ariosto"
+  },
+  {
+    "id": 3900,
+    "question": "In which language did Geoffrey Chaucer write «The Canterbury Tales»?",
+    "option_1": "Middle English",
+    "option_2": "Latin",
+    "option_3": "French",
+    "option_4": "Old Norse",
+    "correct_index": "Middle English"
+  },
+  {
+    "id": 3901,
+    "question": "Which work is thought to have influenced the structure of Geoffrey Chaucer's «The Canterbury Tales»?",
+    "option_1": "Giovanni Boccaccio's «The Decameron»",
+    "option_2": "Miguel de Cervantes's «Don Quixote»",
+    "option_3": "Homer's «Odyssey»",
+    "option_4": "William Shakespeare's «Hamlet»",
+    "correct_index": "Giovanni Boccaccio's «The Decameron»"
+  },
+  {
+    "id": 3902,
+    "question": "Which country did Geoffrey Chaucer, the poet of «The Canterbury Tales», come from?",
+    "option_1": "England",
+    "option_2": "Italy",
+    "option_3": "Russia",
+    "option_4": "Spain",
+    "correct_index": "England"
+  },
+  {
+    "id": 3903,
+    "question": "Which medieval poet does Paul Bettany play in the film «A Knight's Tale» (2001), starring Heath Ledger?",
+    "option_1": "Geoffrey Chaucer",
+    "option_2": "Dante Alighieri",
+    "option_3": "François Villon",
+    "option_4": "Francesco Petrarca",
+    "correct_index": "Geoffrey Chaucer"
+  },
+  {
+    "id": 3904,
+    "question": "Which Knight of the Round Table falls in love with Queen Guinevere, King Arthur's wife?",
+    "option_1": "Lancelot",
+    "option_2": "Don Quixote",
+    "option_3": "Robin Hood",
+    "option_4": "Siegfried",
+    "correct_index": "Lancelot"
+  },
+  {
+    "id": 3905,
+    "question": "What is the name of King Arthur's wizard adviser?",
+    "option_1": "Merlin",
+    "option_2": "Gandalf",
+    "option_3": "Prospero",
+    "option_4": "Dumbledore",
+    "correct_index": "Merlin"
+  },
+  {
+    "id": 3906,
+    "question": "What is the name of King Arthur's castle and court?",
+    "option_1": "Camelot",
+    "option_2": "Narnia",
+    "option_3": "Mordor",
+    "option_4": "Utopia",
+    "correct_index": "Camelot"
+  },
+  {
+    "id": 3907,
+    "question": "Why was the table of King Arthur and his knights round?",
+    "option_1": "So that there was no precedence and all were equal",
+    "option_2": "To fit more food",
+    "option_3": "Because it was made from a single tree trunk",
+    "option_4": "So that it could turn like a wheel",
+    "correct_index": "So that there was no precedence and all were equal"
+  },
+  {
+    "id": 3908,
+    "question": "Which Knight of the Round Table, the purest of them all, finally succeeds in finding the Holy Grail?",
+    "option_1": "Galahad",
+    "option_2": "Mordred",
+    "option_3": "Gawain",
+    "option_4": "Bedivere",
+    "correct_index": "Galahad"
+  },
+  {
+    "id": 3909,
+    "question": "Whom does King Arthur fight in his last battle, at Camlann, where he is mortally wounded?",
+    "option_1": "Mordred",
+    "option_2": "Lancelot",
+    "option_3": "Merlin",
+    "option_4": "The Green Knight",
+    "correct_index": "Mordred"
+  },
+  {
+    "id": 3910,
+    "question": "To which mythical island is the mortally wounded King Arthur carried, according to the legend?",
+    "option_1": "Avalon",
+    "option_2": "Atlantis",
+    "option_3": "Ithaca",
+    "option_4": "Lilliput",
+    "correct_index": "Avalon"
+  },
+  {
+    "id": 3911,
+    "question": "According to the legend of King Arthur, which figure gives him the sword Excalibur and takes it back after his death?",
+    "option_1": "The Lady of the Lake",
+    "option_2": "Morgan le Fay",
+    "option_3": "Guinevere",
+    "option_4": "Isolde",
+    "correct_index": "The Lady of the Lake"
+  },
+  {
+    "id": 3912,
+    "question": "Which legendary object do King Arthur and his knights seek in the Monty Python satirical film (1975)?",
+    "option_1": "The Holy Grail",
+    "option_2": "The Golden Fleece",
+    "option_3": "The Ring of Power",
+    "option_4": "The Ark of the Covenant",
+    "correct_index": "The Holy Grail"
+  },
+  {
+    "id": 3913,
+    "question": "Which actor played Sir Gawain in the film «The Green Knight» (2021), based on the medieval poem about Gawain and the Green Knight?",
+    "option_1": "Dev Patel",
+    "option_2": "Eddie Redmayne",
+    "option_3": "Tom Hiddleston",
+    "option_4": "Rami Malek",
+    "correct_index": "Dev Patel"
+  },
+  {
+    "id": 3914,
+    "question": "In which language is the epic «Beowulf» written?",
+    "option_1": "Old English",
+    "option_2": "Latin",
+    "option_3": "French",
+    "option_4": "Icelandic",
+    "correct_index": "Old English"
+  },
+  {
+    "id": 3915,
+    "question": "Which opponent does the hero of the epic «Beowulf» face in his last battle, in which he himself is killed?",
+    "option_1": "A dragon",
+    "option_2": "A sea giant",
+    "option_3": "A witch",
+    "option_4": "A wolf",
+    "correct_index": "A dragon"
+  },
+  {
+    "id": 3916,
+    "question": "Which Irish Nobel laureate poet translated the epic «Beowulf» in 1999, winning the Whitbread Book of the Year?",
+    "option_1": "Seamus Heaney",
+    "option_2": "W. B. Yeats",
+    "option_3": "Samuel Beckett",
+    "option_4": "James Joyce",
+    "correct_index": "Seamus Heaney"
+  },
+  {
+    "id": 3917,
+    "question": "Which actress played Grendel's mother in Robert Zemeckis's film «Beowulf» (2007)?",
+    "option_1": "Angelina Jolie",
+    "option_2": "Nicole Kidman",
+    "option_3": "Charlize Theron",
+    "option_4": "Cate Blanchett",
+    "correct_index": "Angelina Jolie"
+  },
+  {
+    "id": 3918,
+    "question": "Which fantasy writer co-wrote, with Roger Avary, the screenplay of the film «Beowulf» (2007)?",
+    "option_1": "Neil Gaiman",
+    "option_2": "George R. R. Martin",
+    "option_3": "Terry Pratchett",
+    "option_4": "Philip Pullman",
+    "correct_index": "Neil Gaiman"
+  },
+  {
+    "id": 3919,
+    "question": "In the medieval German epic about the hero Siegfried and the Nibelungs, where is the hero's only vulnerable spot?",
+    "option_1": "Between his shoulder blades",
+    "option_2": "On his heel",
+    "option_3": "On his neck",
+    "option_4": "On his right hand",
+    "correct_index": "Between his shoulder blades"
+  },
+  {
+    "id": 3920,
+    "question": "In the medieval German epic about the hero Siegfried and the Nibelungs, who kills the hero with a spear in his vulnerable spot?",
+    "option_1": "Hagen",
+    "option_2": "Gunther",
+    "option_3": "Attila",
+    "option_4": "Alberich",
+    "correct_index": "Hagen"
+  },
+  {
+    "id": 3921,
+    "question": "In the medieval legend of Tristan and Isolde, what lie does Tristan's wife, Isolde of the White Hands, tell the dying Tristan when the ship bringing his beloved, Isolde the Fair, arrives?",
+    "option_1": "That the ship's sails are black",
+    "option_2": "That his beloved has died",
+    "option_3": "That King Mark has forgiven him",
+    "option_4": "That the potion was poison",
+    "correct_index": "That the ship's sails are black"
+  },
+  {
+    "id": 3922,
+    "question": "Which country is Princess Isolde, Tristan's beloved in the medieval legend, from?",
+    "option_1": "Ireland",
+    "option_2": "Egypt",
+    "option_3": "India",
+    "option_4": "Japan",
+    "correct_index": "Ireland"
+  },
+  {
+    "id": 3923,
+    "question": "Which composer wrote the opera «Tristan und Isolde», which premiered in Munich in 1865?",
+    "option_1": "Richard Wagner",
+    "option_2": "Giuseppe Verdi",
+    "option_3": "Wolfgang Amadeus Mozart",
+    "option_4": "Giacomo Puccini",
+    "correct_index": "Richard Wagner"
+  },
+  {
+    "id": 3924,
+    "question": "Which 15th-century French poet, with an adventurous life and frequent imprisonments, wrote the line «But where are the snows of yesteryear?»",
+    "option_1": "François Villon",
+    "option_2": "Arthur Rimbaud",
+    "option_3": "Charles Baudelaire",
+    "option_4": "Paul Verlaine",
+    "correct_index": "François Villon"
+  },
+  {
+    "id": 3925,
+    "question": "Which medieval writer is considered the first woman in Europe to earn her living by writing?",
+    "option_1": "Christine de Pizan",
+    "option_2": "Jane Austen",
+    "option_3": "Virginia Woolf",
+    "option_4": "George Sand",
+    "correct_index": "Christine de Pizan"
+  },
+  {
+    "id": 3926,
+    "question": "In which city was Christine de Pizan, who lived and wrote in France, born in 1364?",
+    "option_1": "Venice",
+    "option_2": "Paris",
+    "option_3": "Lyon",
+    "option_4": "Barcelona",
+    "correct_index": "Venice"
+  },
+  {
+    "id": 3927,
+    "question": "What is Carl Orff's famous cantata «Carmina Burana» (1937) based on?",
+    "option_1": "Medieval poems from a manuscript found in a Bavarian monastery",
+    "option_2": "Psalms of the Old Testament",
+    "option_3": "Poems by Johann Wolfgang von Goethe",
+    "option_4": "Ancient Greek hymns",
+    "correct_index": "Medieval poems from a manuscript found in a Bavarian monastery"
+  },
+  {
+    "id": 3928,
+    "question": "Which Persian poet wrote the quatrains of the «Rubaiyat»?",
+    "option_1": "Omar Khayyam",
+    "option_2": "William Shakespeare",
+    "option_3": "Charles Dickens",
+    "option_4": "Mark Twain",
+    "correct_index": "Omar Khayyam"
+  },
+  {
+    "id": 3929,
+    "question": "In which fields was Omar Khayyam, the poet of the «Rubaiyat», famous in his time?",
+    "option_1": "Mathematics and astronomy",
+    "option_2": "Painting and sculpture",
+    "option_3": "Medicine and surgery",
+    "option_4": "Navigation and cartography",
+    "correct_index": "Mathematics and astronomy"
+  },
+  {
+    "id": 3930,
+    "question": "What does the word «Rubaiyat», the title of Omar Khayyam's collection, mean?",
+    "option_1": "Quatrains",
+    "option_2": "Songs of wine",
+    "option_3": "Poems of the night",
+    "option_4": "Love letters",
+    "correct_index": "Quatrains"
+  },
+  {
+    "id": 3931,
+    "question": "Which English poet made Omar Khayyam's «Rubaiyat» famous in the West with his free translation of 1859?",
+    "option_1": "Edward Fitzgerald",
+    "option_2": "Lord Byron",
+    "option_3": "Alfred Tennyson",
+    "option_4": "William Wordsworth",
+    "correct_index": "Edward Fitzgerald"
+  },
+  {
+    "id": 3932,
+    "question": "In which city of Asia Minor did the Persian mystic poet Rumi live and is buried?",
+    "option_1": "Konya (Iconium)",
+    "option_2": "Smyrna",
+    "option_3": "Trebizond",
+    "option_4": "Bursa",
+    "correct_index": "Konya (Iconium)"
+  },
+  {
+    "id": 3933,
+    "question": "How many voyages does Sinbad the Sailor make, according to the tales of «One Thousand and One Nights»?",
+    "option_1": "Seven",
+    "option_2": "Three",
+    "option_3": "Twelve",
+    "option_4": "Twenty",
+    "correct_index": "Seven"
+  },
+  {
+    "id": 3934,
+    "question": "What is the magic phrase that opens the robbers' cave in the tale «Ali Baba and the Forty Thieves»?",
+    "option_1": "«Open, Sesame!»",
+    "option_2": "«Abracadabra!»",
+    "option_3": "«Hocus Pocus!»",
+    "option_4": "«Sim Sala Bim!»",
+    "correct_index": "«Open, Sesame!»"
+  },
+  {
+    "id": 3935,
+    "question": "Which actor played El Cid, the hero of the Spanish medieval epic, in the film «El Cid» (1961)?",
+    "option_1": "Charlton Heston",
+    "option_2": "Kirk Douglas",
+    "option_3": "Burt Lancaster",
+    "option_4": "Gregory Peck",
+    "correct_index": "Charlton Heston"
+  },
+  {
+    "id": 3936,
+    "question": "Which actor played Robin Hood in the film «Robin Hood: Prince of Thieves» (1991)?",
+    "option_1": "Kevin Costner",
+    "option_2": "Tom Cruise",
+    "option_3": "Brad Pitt",
+    "option_4": "Leonardo DiCaprio",
+    "correct_index": "Kevin Costner"
+  },
+  {
+    "id": 3937,
+    "question": "Which actor played the Sheriff of Nottingham in the film «Robin Hood: Prince of Thieves» (1991)?",
+    "option_1": "Alan Rickman",
+    "option_2": "Anthony Hopkins",
+    "option_3": "Gary Oldman",
+    "option_4": "Jeremy Irons",
+    "correct_index": "Alan Rickman"
+  },
+  {
+    "id": 3938,
+    "question": "Which actor played the young novice Adso, alongside Sean Connery, in the film «The Name of the Rose» (1986)?",
+    "option_1": "Christian Slater",
+    "option_2": "Johnny Depp",
+    "option_3": "Tom Cruise",
+    "option_4": "River Phoenix",
+    "correct_index": "Christian Slater"
+  },
+  {
+    "id": 3939,
+    "question": "In Umberto Eco's novel «The Name of the Rose», which lost book lies at the centre of the murders in the abbey?",
+    "option_1": "The second book of Aristotle's «Poetics», on comedy",
+    "option_2": "A lost gospel",
+    "option_3": "A manuscript of the «Divine Comedy»",
+    "option_4": "Leonardo da Vinci's «Codex»",
+    "correct_index": "The second book of Aristotle's «Poetics», on comedy"
+  },
+  {
+    "id": 3940,
+    "question": "Which of the following works was written first?",
+    "option_1": "Beowulf (anonymous)",
+    "option_2": "Rubaiyat (Omar Khayyam)",
+    "option_3": "Divine Comedy (Dante Alighieri)",
+    "option_4": "The Decameron (Giovanni Boccaccio)",
+    "correct_index": "Beowulf (anonymous)"
+  },
+  {
+    "id": 3941,
+    "question": "Which of the following poets was born first?",
+    "option_1": "Dante Alighieri",
+    "option_2": "Francesco Petrarca",
+    "option_3": "Giovanni Boccaccio",
+    "option_4": "François Villon",
+    "correct_index": "Dante Alighieri"
+  },
+  {
+    "id": 3979,
+    "question": "What is the name of Roland's sword in «The Song of Roland»?",
+    "option_1": "Durendal",
+    "option_2": "Excalibur",
+    "option_3": "Tizona",
+    "option_4": "Joyeuse",
+    "correct_index": "Durendal"
+  },
+  {
+    "id": 3980,
+    "question": "Who betrays Roland to the Saracens in «The Song of Roland»?",
+    "option_1": "Ganelon",
+    "option_2": "Oliver",
+    "option_3": "Mordred",
+    "option_4": "Hagen",
+    "correct_index": "Ganelon"
+  },
+  {
+    "id": 3981,
+    "question": "What does Roland blow, in «The Song of Roland», to call Charlemagne for help?",
+    "option_1": "A horn (the oliphant)",
+    "option_2": "A violin",
+    "option_3": "A flute",
+    "option_4": "A piano",
+    "correct_index": "A horn (the oliphant)"
+  },
+  {
+    "id": 3982,
+    "question": "How does the hero of «The Song of Roland» finally die?",
+    "option_1": "His temples burst from the effort of blowing the horn",
+    "option_2": "Charlemagne himself kills him",
+    "option_3": "He drowns in a river",
+    "option_4": "He is poisoned at a feast",
+    "correct_index": "His temples burst from the effort of blowing the horn"
+  },
+  {
+    "id": 3983,
+    "question": "In which country is the medieval epic of El Cid set?",
+    "option_1": "Spain",
+    "option_2": "Japan",
+    "option_3": "Brazil",
+    "option_4": "Australia",
+    "correct_index": "Spain"
+  },
+  {
+    "id": 3984,
+    "question": "What is the name of El Cid's horse?",
+    "option_1": "Babieca",
+    "option_2": "Rocinante",
+    "option_3": "Bucephalus",
+    "option_4": "Pegasus",
+    "correct_index": "Babieca"
+  },
+  {
+    "id": 3985,
+    "question": "From which biblical ancestor is the monster Grendel descended, according to the epic «Beowulf»?",
+    "option_1": "Cain",
+    "option_2": "Judas",
+    "option_3": "Noah",
+    "option_4": "Goliath",
+    "correct_index": "Cain"
+  },
+  {
+    "id": 3986,
+    "question": "In «Sir Gawain and the Green Knight», when must Gawain receive the return blow of the axe?",
+    "option_1": "In a year and a day",
+    "option_2": "The next day",
+    "option_3": "In seven years",
+    "option_4": "At the end of his life",
+    "correct_index": "In a year and a day"
+  },
+  {
+    "id": 3987,
+    "question": "In «Sir Gawain and the Green Knight», what finally happens to Gawain when he receives the return blow?",
+    "option_1": "A small wound on his neck",
+    "option_2": "He loses his head",
+    "option_3": "He loses one of his arms",
+    "option_4": "Nothing, because the Knight does not appear",
+    "correct_index": "A small wound on his neck"
+  },
+  {
+    "id": 3988,
+    "question": "The «beheading game» motif in «Sir Gawain and the Green Knight» appears earlier in a story about which hero of Irish mythology?",
+    "option_1": "Cú Chulainn",
+    "option_2": "Fionn mac Cumhaill",
+    "option_3": "Oisín",
+    "option_4": "Lugh",
+    "correct_index": "Cú Chulainn"
+  },
+  {
+    "id": 3989,
+    "question": "From which work did J. R. R. Tolkien take the names of the dwarves in «The Hobbit», as well as the name Gandalf?",
+    "option_1": "The Norse poem «Völuspá» of the «Edda»",
+    "option_2": "«Beowulf»",
+    "option_3": "The Finnish «Kalevala»",
+    "option_4": "«The Nibelungenlied»",
+    "correct_index": "The Norse poem «Völuspá» of the «Edda»"
+  },
+  {
+    "id": 3990,
+    "question": "Which country was Snorri Sturluson, author of the «Prose Edda» (13th century), from?",
+    "option_1": "Iceland",
+    "option_2": "Norway",
+    "option_3": "Denmark",
+    "option_4": "Sweden",
+    "correct_index": "Iceland"
+  },
+  {
+    "id": 3991,
+    "question": "How did the Icelandic writer Snorri Sturluson die in 1241?",
+    "option_1": "He was murdered on the orders of the Norwegian King Haakon",
+    "option_2": "He drowned in a shipwreck",
+    "option_3": "He died of the plague",
+    "option_4": "He was killed in battle against Vikings",
+    "correct_index": "He was murdered on the orders of the Norwegian King Haakon"
+  },
+  {
+    "id": 3992,
+    "question": "What animal is the cunning Reynard, hero of medieval European fables?",
+    "option_1": "A fox",
+    "option_2": "An elephant",
+    "option_3": "A camel",
+    "option_4": "A penguin",
+    "correct_index": "A fox"
+  },
+  {
+    "id": 3993,
+    "question": "Who is the permanent adversary and victim of Reynard the Fox in the medieval fables?",
+    "option_1": "Isengrim the wolf",
+    "option_2": "The hare",
+    "option_3": "The raven",
+    "option_4": "The elephant",
+    "correct_index": "Isengrim the wolf"
+  },
+  {
+    "id": 3994,
+    "question": "Which 12th-century cleric wrote in Latin the «Historia Regum Britanniae», which made King Arthur and Merlin known throughout Europe?",
+    "option_1": "Geoffrey of Monmouth",
+    "option_2": "Thomas Malory",
+    "option_3": "Chrétien de Troyes",
+    "option_4": "Geoffrey Chaucer",
+    "correct_index": "Geoffrey of Monmouth"
+  },
+  {
+    "id": 3995,
+    "question": "Which French poet wrote the unfinished work «Perceval ou le Conte du Graal», in which the Grail appears for the first time?",
+    "option_1": "Chrétien de Troyes",
+    "option_2": "Thomas Malory",
+    "option_3": "Geoffrey of Monmouth",
+    "option_4": "Wolfram von Eschenbach",
+    "correct_index": "Chrétien de Troyes"
+  },
+  {
+    "id": 3996,
+    "question": "Which printer published Thomas Malory's «Le Morte d'Arthur» in 1485, also giving it its title?",
+    "option_1": "William Caxton",
+    "option_2": "Johannes Gutenberg",
+    "option_3": "Aldo Manuzio",
+    "option_4": "Christophe Plantin",
+    "correct_index": "William Caxton"
+  },
+  {
+    "id": 3997,
+    "question": "Where did Thomas Malory most probably write «Le Morte d'Arthur»?",
+    "option_1": "In Newgate prison",
+    "option_2": "In a Welsh monastery",
+    "option_3": "At the court of the King of France",
+    "option_4": "On a ship to the Holy Land",
+    "correct_index": "In Newgate prison"
+  },
+  {
+    "id": 3998,
+    "question": "Which of the following Arthurian works was written first?",
+    "option_1": "Historia Regum Britanniae (Geoffrey of Monmouth)",
+    "option_2": "Perceval (Chrétien de Troyes)",
+    "option_3": "Parzival (Wolfram von Eschenbach)",
+    "option_4": "Le Morte d'Arthur (Thomas Malory)",
+    "correct_index": "Historia Regum Britanniae (Geoffrey of Monmouth)"
+  },
+  {
+    "id": 3999,
+    "question": "Which composer based his last opera on Wolfram von Eschenbach's medieval epic «Parzival»?",
+    "option_1": "Richard Wagner",
+    "option_2": "Giuseppe Verdi",
+    "option_3": "Wolfgang Amadeus Mozart",
+    "option_4": "Giacomo Puccini",
+    "correct_index": "Richard Wagner"
+  },
+  {
+    "id": 4000,
+    "question": "Which of Arthur's knights, the king's nephew, appears as an old man in Kazuo Ishiguro's novel «The Buried Giant»?",
+    "option_1": "Gawain",
+    "option_2": "Lancelot",
+    "option_3": "Galahad",
+    "option_4": "Mordred",
+    "correct_index": "Gawain"
+  },
+  {
+    "id": 4001,
+    "question": "In Kazuo Ishiguro's novel «The Buried Giant», what causes the mist that erases people's memories?",
+    "option_1": "The breath of a she-dragon",
+    "option_2": "A magic potion of Merlin's",
+    "option_3": "A solar eclipse",
+    "option_4": "A plague epidemic",
+    "correct_index": "The breath of a she-dragon"
+  },
+  {
+    "id": 4002,
+    "question": "Which writer's novel is the basis of the Disney animated film «The Sword in the Stone» (1963)?",
+    "option_1": "T. H. White",
+    "option_2": "J. R. R. Tolkien",
+    "option_3": "C. S. Lewis",
+    "option_4": "Lewis Carroll",
+    "correct_index": "T. H. White"
+  },
+  {
+    "id": 4003,
+    "question": "Which director made the film «Excalibur» (1981), based on the work of Thomas Malory?",
+    "option_1": "John Boorman",
+    "option_2": "Ridley Scott",
+    "option_3": "Terry Gilliam",
+    "option_4": "Steven Spielberg",
+    "correct_index": "John Boorman"
+  },
+  {
+    "id": 4004,
+    "question": "Which actress played the sorceress Morgana in John Boorman's film «Excalibur» (1981)?",
+    "option_1": "Helen Mirren",
+    "option_2": "Judi Dench",
+    "option_3": "Vanessa Redgrave",
+    "option_4": "Emma Thompson",
+    "correct_index": "Helen Mirren"
+  },
+  {
+    "id": 4005,
+    "question": "In Dante Alighieri's «Divine Comedy», where is the phrase «Abandon all hope, ye who enter here» written?",
+    "option_1": "On the gate of Hell",
+    "option_2": "At the entrance to Paradise",
+    "option_3": "On the gates of Troy",
+    "option_4": "On the summit of Olympus",
+    "correct_index": "On the gate of Hell"
+  },
+  {
+    "id": 4006,
+    "question": "The line «Midway upon the journey of our life» opens the «Divine Comedy». How old is Dante Alighieri on his journey, in 1300?",
+    "option_1": "35",
+    "option_2": "21",
+    "option_3": "50",
+    "option_4": "70",
+    "correct_index": "35"
+  },
+  {
+    "id": 4007,
+    "question": "In Dante Alighieri's «Inferno», Count Ugolino eternally gnaws the head of his enemy. How had he himself died?",
+    "option_1": "Of starvation, locked in a tower in Pisa with his sons and grandsons",
+    "option_2": "In a duel",
+    "option_3": "From poison at a meal",
+    "option_4": "At the stake as a heretic",
+    "correct_index": "Of starvation, locked in a tower in Pisa with his sons and grandsons"
+  },
+  {
+    "id": 4008,
+    "question": "Who replaces Beatrice as Dante Alighieri's last guide in the «Paradiso» of the «Divine Comedy»?",
+    "option_1": "Saint Bernard of Clairvaux",
+    "option_2": "Virgil",
+    "option_3": "Thomas Aquinas",
+    "option_4": "Saint Francis of Assisi",
+    "correct_index": "Saint Bernard of Clairvaux"
+  },
+  {
+    "id": 4009,
+    "question": "Whom did Auguste Rodin's sculpture «The Thinker» originally depict?",
+    "option_1": "Dante Alighieri",
+    "option_2": "Socrates",
+    "option_3": "Michelangelo",
+    "option_4": "Virgil",
+    "correct_index": "Dante Alighieri"
+  },
+  {
+    "id": 4010,
+    "question": "Which French artist created the famous engraved illustrations of Dante Alighieri's «Inferno», published in 1861?",
+    "option_1": "Gustave Doré",
+    "option_2": "Auguste Rodin",
+    "option_3": "Claude Monet",
+    "option_4": "Paul Cézanne",
+    "correct_index": "Gustave Doré"
+  },
+  {
+    "id": 4011,
+    "question": "In which city was Francesco Petrarca crowned poet laureate, on 8 April 1341?",
+    "option_1": "Rome",
+    "option_2": "Florence",
+    "option_3": "Avignon",
+    "option_4": "Naples",
+    "correct_index": "Rome"
+  },
+  {
+    "id": 4012,
+    "question": "Which mountain did Francesco Petrarca climb in 1336, writing a famous letter about it that earned him the title «father of mountaineering»?",
+    "option_1": "Mont Ventoux",
+    "option_2": "Mont Blanc",
+    "option_3": "Mount Olympus",
+    "option_4": "Vesuvius",
+    "correct_index": "Mont Ventoux"
+  },
+  {
+    "id": 4013,
+    "question": "Of which movement is the Italian poet Francesco Petrarca considered the «father»?",
+    "option_1": "Humanism",
+    "option_2": "Surrealism",
+    "option_3": "Dadaism",
+    "option_4": "Cubism",
+    "correct_index": "Humanism"
+  },
+  {
+    "id": 4014,
+    "question": "Who was the first poet buried in Poets' Corner in Westminster Abbey?",
+    "option_1": "Geoffrey Chaucer",
+    "option_2": "William Shakespeare",
+    "option_3": "John Milton",
+    "option_4": "Edmund Spenser",
+    "correct_index": "Geoffrey Chaucer"
+  },
+  {
+    "id": 4015,
+    "question": "Which public post did Geoffrey Chaucer hold for twelve years, from 1374?",
+    "option_1": "Comptroller of customs (for wool) in the Port of London",
+    "option_2": "Mayor of London",
+    "option_3": "Judge in Canterbury",
+    "option_4": "Ambassador to Rome",
+    "correct_index": "Comptroller of customs (for wool) in the Port of London"
+  },
+  {
+    "id": 4016,
+    "question": "In Geoffrey Chaucer's «The Canterbury Tales», how many husbands has the Wife of Bath married?",
+    "option_1": "Five",
+    "option_2": "One",
+    "option_3": "Three",
+    "option_4": "Ten",
+    "correct_index": "Five"
+  },
+  {
+    "id": 4017,
+    "question": "To which Paris cemetery were the remains of the medieval lovers Abelard and Héloïse moved in 1817?",
+    "option_1": "Père-Lachaise",
+    "option_2": "Montparnasse",
+    "option_3": "Montmartre",
+    "option_4": "The Panthéon",
+    "correct_index": "Père-Lachaise"
+  },
+  {
+    "id": 4018,
+    "question": "Where did Boethius write «The Consolation of Philosophy» (c. 524)?",
+    "option_1": "In prison, awaiting his execution",
+    "option_2": "In an Irish monastery",
+    "option_3": "In Justinian's palace",
+    "option_4": "On a journey to Egypt",
+    "correct_index": "In prison, awaiting his execution"
+  },
+  {
+    "id": 4019,
+    "question": "In Umberto Eco's novel «Baudolino», which Byzantine historian does the hero save during the sack of Constantinople in 1204?",
+    "option_1": "Niketas Choniates",
+    "option_2": "Michael Psellos",
+    "option_3": "Anna Komnene",
+    "option_4": "Procopius",
+    "correct_index": "Niketas Choniates"
+  },
+  {
+    "id": 4020,
+    "question": "Which emperor adopts the hero of Umberto Eco's novel «Baudolino»?",
+    "option_1": "Frederick Barbarossa",
+    "option_2": "Charlemagne",
+    "option_3": "Richard the Lionheart",
+    "option_4": "Justinian",
+    "correct_index": "Frederick Barbarossa"
+  },
+  {
+    "id": 4021,
+    "question": "Who wrote the historical novel «Ivanhoe» (1819)?",
+    "option_1": "Walter Scott",
+    "option_2": "Stephen King",
+    "option_3": "J. K. Rowling",
+    "option_4": "Agatha Christie",
+    "correct_index": "Walter Scott"
+  },
+  {
+    "id": 4022,
+    "question": "In Walter Scott's novel «Ivanhoe», who is hiding behind the mysterious «Black Knight»?",
+    "option_1": "King Richard the Lionheart",
+    "option_2": "Prince John",
+    "option_3": "Ivanhoe himself",
+    "option_4": "The Sheriff of Nottingham",
+    "correct_index": "King Richard the Lionheart"
+  },
+  {
+    "id": 4023,
+    "question": "Which legendary outlaw appears in Walter Scott's novel «Ivanhoe» under the name Locksley?",
+    "option_1": "Robin Hood",
+    "option_2": "William Tell",
+    "option_3": "Rob Roy",
+    "option_4": "Zorro",
+    "correct_index": "Robin Hood"
+  },
+  {
+    "id": 4024,
+    "question": "Which of the following dates is the period in which Victor Hugo's novel «The Hunchback of Notre-Dame» is set?",
+    "option_1": "1482",
+    "option_2": "1789",
+    "option_3": "1871",
+    "option_4": "1914",
+    "correct_index": "1482"
+  },
+  {
+    "id": 4025,
+    "question": "Maurice Druon's series of historical novels about the last Capetian kings of France begins with the curse of a Grand Master at the stake. Of which order?",
+    "option_1": "The Knights Templar",
+    "option_2": "The Knights Hospitaller",
+    "option_3": "The Teutonic Knights",
+    "option_4": "The Jesuits",
+    "correct_index": "The Knights Templar"
+  },
+  {
+    "id": 4026,
+    "question": "Which fantasy writer called Maurice Druon's series «The Accursed Kings» «the original Game of Thrones»?",
+    "option_1": "George R. R. Martin",
+    "option_2": "J. R. R. Tolkien",
+    "option_3": "J. K. Rowling",
+    "option_4": "Ken Follett",
+    "correct_index": "George R. R. Martin"
+  },
+  {
+    "id": 4027,
+    "question": "Which actress played Marian in Ridley Scott's film «Robin Hood» (2010), with Russell Crowe?",
+    "option_1": "Cate Blanchett",
+    "option_2": "Keira Knightley",
+    "option_3": "Mary Elizabeth Mastrantonio",
+    "option_4": "Audrey Hepburn",
+    "correct_index": "Cate Blanchett"
+  },
+  {
+    "id": 4028,
+    "question": "In which language was Ferdowsi's epic poem «Shahnameh» written?",
+    "option_1": "Persian",
+    "option_2": "Japanese",
+    "option_3": "Finnish",
+    "option_4": "Portuguese",
+    "correct_index": "Persian"
+  },
+  {
+    "id": 4029,
+    "question": "In Ferdowsi's «Shahnameh», whom does the hero Rostam unknowingly kill in single combat?",
+    "option_1": "His son",
+    "option_2": "His father",
+    "option_3": "His brother",
+    "option_4": "His king",
+    "correct_index": "His son"
+  },
+  {
+    "id": 4030,
+    "question": "Which 14th-century Persian poet inspired Johann Wolfgang von Goethe's collection «West-östlicher Divan» (1819)?",
+    "option_1": "Hafez",
+    "option_2": "Omar Khayyam",
+    "option_3": "Rumi",
+    "option_4": "Ferdowsi",
+    "correct_index": "Hafez"
+  },
+  {
+    "id": 4031,
+    "question": "In Nizami's love poem «Layla and Majnun», what does the hero's nickname, «Majnun», mean?",
+    "option_1": "Mad, possessed",
+    "option_2": "Prince",
+    "option_3": "Poet",
+    "option_4": "Warrior",
+    "correct_index": "Mad, possessed"
+  },
+  {
+    "id": 4032,
+    "question": "Which work by Rumi, in six books with about 25,000 verses, has been called «the Quran in Persian»?",
+    "option_1": "Masnavi",
+    "option_2": "Rubaiyat",
+    "option_3": "Shahnameh",
+    "option_4": "Layla and Majnun",
+    "correct_index": "Masnavi"
+  },
+  {
+    "id": 4033,
+    "question": "Why does Scheherazade tell the king a story every night in «One Thousand and One Nights»?",
+    "option_1": "To postpone her execution, leaving each story unfinished",
+    "option_2": "To win a bet",
+    "option_3": "Because the king cannot sleep because of the noise",
+    "option_4": "Because she is his grandmother",
+    "correct_index": "To postpone her execution, leaving each story unfinished"
+  },
+  {
+    "id": 4034,
+    "question": "Which Russian composer wrote the symphonic suite «Scheherazade» (1888), inspired by «One Thousand and One Nights»?",
+    "option_1": "Nikolai Rimsky-Korsakov",
+    "option_2": "Pyotr Ilyich Tchaikovsky",
+    "option_3": "Igor Stravinsky",
+    "option_4": "Sergei Rachmaninoff",
+    "correct_index": "Nikolai Rimsky-Korsakov"
+  },
+  {
+    "id": 4035,
+    "question": "Which Russian composer drew on the medieval epic of Prince Igor's campaign (12th century) for an opera he left unfinished when he died in 1887?",
+    "option_1": "Alexander Borodin",
+    "option_2": "Nikolai Rimsky-Korsakov",
+    "option_3": "Pyotr Ilyich Tchaikovsky",
+    "option_4": "Igor Stravinsky",
+    "correct_index": "Alexander Borodin"
+  },
+  {
+    "id": 4036,
+    "question": "According to legend, how did the Chinese poet Li Bai die?",
+    "option_1": "He drowned trying to embrace the moon's reflection in the river",
+    "option_2": "He was eaten by a dragon",
+    "option_3": "He died in a running race",
+    "option_4": "He got lost looking for treasure in the desert",
+    "correct_index": "He drowned trying to embrace the moon's reflection in the river"
+  },
+  {
+    "id": 4037,
+    "question": "In which century did the Chinese poet Li Bai live?",
+    "option_1": "The 8th century AD",
+    "option_2": "The 2nd century BC",
+    "option_3": "The 13th century AD",
+    "option_4": "The 17th century AD",
+    "correct_index": "The 8th century AD"
+  },
+  {
+    "id": 4038,
+    "question": "Which composer wrote the opera cycle «The Ring of the Nibelung»?",
+    "option_1": "Richard Wagner",
+    "option_2": "Elton John",
+    "option_3": "Freddie Mercury",
+    "option_4": "Bob Marley",
+    "correct_index": "Richard Wagner"
+  },
+  {
+    "id": 4039,
+    "question": "Which of the following operas by Richard Wagner does **NOT** belong to the cycle «The Ring of the Nibelung»?",
+    "option_1": "«Tristan und Isolde»",
+    "option_2": "«Das Rheingold»",
+    "option_3": "«Die Walküre»",
+    "option_4": "«Götterdämmerung»",
+    "correct_index": "«Tristan und Isolde»"
+  },
+  {
+    "id": 4040,
+    "question": "Which of the following 19th-century works inspired by the Middle Ages appeared first?",
+    "option_1": "«Ivanhoe» (Walter Scott)",
+    "option_2": "Illustrations for the «Inferno» (Gustave Doré)",
+    "option_3": "«Parsifal» (Richard Wagner)",
+    "option_4": "«Scheherazade» (Nikolai Rimsky-Korsakov)",
+    "correct_index": "«Ivanhoe» (Walter Scott)"
+  },
+  {
+    "id": 4041,
+    "question": "Which of the following poets was born last?",
+    "option_1": "Geoffrey Chaucer",
+    "option_2": "Francesco Petrarca",
+    "option_3": "Snorri Sturluson",
+    "option_4": "Li Bai",
+    "correct_index": "Geoffrey Chaucer"
+  },
+  {
+    "id": 4142,
+    "question": "Which 16th-century French writer had as his motto the question «Que sais-je?» («What do I know?»)?",
+    "option_1": "Michel de Montaigne",
+    "option_2": "Émile Zola",
+    "option_3": "Jules Verne",
+    "option_4": "Alexandre Dumas",
+    "correct_index": "Michel de Montaigne"
+  },
+  {
+    "id": 4143,
+    "question": "Where was the library in which Michel de Montaigne wrote his «Essays»?",
+    "option_1": "In a Paris café",
+    "option_2": "In a tower of his château",
+    "option_3": "In a monastery in the Alps",
+    "option_4": "On a ship in the Atlantic",
+    "correct_index": "In a tower of his château"
+  },
+  {
+    "id": 4144,
+    "question": "Which office did Michel de Montaigne hold in the city of Bordeaux?",
+    "option_1": "Mayor",
+    "option_2": "King",
+    "option_3": "Archbishop",
+    "option_4": "Admiral of the French fleet",
+    "correct_index": "Mayor"
+  },
+  {
+    "id": 4145,
+    "question": "What was Michel de Montaigne's job at the Parlement of Bordeaux, where he met Étienne de La Boétie?",
+    "option_1": "Painter",
+    "option_2": "Shipbuilder",
+    "option_3": "Actor",
+    "option_4": "Magistrate",
+    "correct_index": "Magistrate"
+  },
+  {
+    "id": 4146,
+    "question": "Which English philosopher and statesman published the book «Essays» in 1597, borrowing the term from Montaigne?",
+    "option_1": "J. R. R. Tolkien",
+    "option_2": "Francis Bacon",
+    "option_3": "Charles Dickens",
+    "option_4": "Oscar Wilde",
+    "correct_index": "Francis Bacon"
+  },
+  {
+    "id": 4147,
+    "question": "«Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.» Who wrote this?",
+    "option_1": "Agatha Christie",
+    "option_2": "Dan Brown",
+    "option_3": "Francis Bacon",
+    "option_4": "Stephen King",
+    "correct_index": "Francis Bacon"
+  },
+  {
+    "id": 4148,
+    "question": "Which high office did Francis Bacon take up in 1618?",
+    "option_1": "Mayor of New York",
+    "option_2": "Archbishop of Canterbury",
+    "option_3": "Lord Chancellor of England",
+    "option_4": "King of Scotland",
+    "correct_index": "Lord Chancellor of England"
+  },
+  {
+    "id": 4149,
+    "question": "Which satirical writer wrote «A Modest Proposal» in 1729?",
+    "option_1": "J. K. Rowling",
+    "option_2": "Jonathan Swift",
+    "option_3": "Arthur Conan Doyle",
+    "option_4": "Agatha Christie",
+    "correct_index": "Jonathan Swift"
+  },
+  {
+    "id": 4150,
+    "question": "What does Jonathan Swift ironically «propose» for the children of the poor in «A Modest Proposal»?",
+    "option_1": "That they go to school for free",
+    "option_2": "That they all learn to write poetry",
+    "option_3": "That the king adopts them",
+    "option_4": "That they be sold as food to the rich",
+    "correct_index": "That they be sold as food to the rich"
+  },
+  {
+    "id": 4151,
+    "question": "For the poor of which country does Jonathan Swift write the satirical essay «A Modest Proposal» (1729)?",
+    "option_1": "Ireland",
+    "option_2": "Japan",
+    "option_3": "Brazil",
+    "option_4": "Egypt",
+    "correct_index": "Ireland"
+  },
+  {
+    "id": 4152,
+    "question": "Which writer wrote the essay «A Room of One's Own» (1929)?",
+    "option_1": "J. K. Rowling",
+    "option_2": "Virginia Woolf",
+    "option_3": "Enid Blyton",
+    "option_4": "Agatha Christie",
+    "correct_index": "Virginia Woolf"
+  },
+  {
+    "id": 4153,
+    "question": "What does a woman need in order to write fiction, according to Virginia Woolf in the essay «A Room of One's Own»?",
+    "option_1": "A degree in theology",
+    "option_2": "A writer husband",
+    "option_3": "A royal licence",
+    "option_4": "Money and a room of her own",
+    "correct_index": "Money and a room of her own"
+  },
+  {
+    "id": 4154,
+    "question": "At which university did Virginia Woolf give the lectures in 1928 from which the essay «A Room of One's Own» was born?",
+    "option_1": "The University of Tokyo",
+    "option_2": "Cambridge",
+    "option_3": "The University of Sydney",
+    "option_4": "The University of Cape Town",
+    "correct_index": "Cambridge"
+  },
+  {
+    "id": 4155,
+    "question": "Which movement did Ralph Waldo Emerson found with the essay «Nature» (1836)?",
+    "option_1": "Transcendentalism",
+    "option_2": "Dadaism",
+    "option_3": "Futurism",
+    "option_4": "Surrealism",
+    "correct_index": "Transcendentalism"
+  },
+  {
+    "id": 4156,
+    "question": "Which American writer wrote the essay «Civil Disobedience» (1849)?",
+    "option_1": "John Grisham",
+    "option_2": "Stephen King",
+    "option_3": "Dan Brown",
+    "option_4": "Henry David Thoreau",
+    "correct_index": "Henry David Thoreau"
+  },
+  {
+    "id": 4157,
+    "question": "Why did Henry David Thoreau spend a night in jail in 1846?",
+    "option_1": "Because he fought a duel with a senator",
+    "option_2": "Because he stole books from Harvard",
+    "option_3": "He refused to pay a tax, protesting against slavery and the Mexican War",
+    "option_4": "Because he took part in a train robbery",
+    "correct_index": "He refused to pay a tax, protesting against slavery and the Mexican War"
+  },
+  {
+    "id": 4158,
+    "question": "Which two leaders of non-violent resistance were influenced by Henry David Thoreau's essay «Civil Disobedience»?",
+    "option_1": "Stalin and Mao",
+    "option_2": "Churchill and Roosevelt",
+    "option_3": "Napoleon and Bismarck",
+    "option_4": "Mahatma Gandhi and Martin Luther King",
+    "correct_index": "Mahatma Gandhi and Martin Luther King"
+  },
+  {
+    "id": 4159,
+    "question": "Where was Henry David Thoreau living when he was arrested in 1846 for not paying his tax?",
+    "option_1": "In London",
+    "option_2": "In Paris",
+    "option_3": "In Rome",
+    "option_4": "At Walden Pond, near Concord",
+    "correct_index": "At Walden Pond, near Concord"
+  },
+  {
+    "id": 4160,
+    "question": "What was George Orwell's real name?",
+    "option_1": "William Shakespeare",
+    "option_2": "Eric Arthur Blair",
+    "option_3": "Charles Dickens",
+    "option_4": "Winston Churchill",
+    "correct_index": "Eric Arthur Blair"
+  },
+  {
+    "id": 4161,
+    "question": "In which country did George Orwell serve as a policeman, an experience he recounts in the essay «Shooting an Elephant»?",
+    "option_1": "Argentina",
+    "option_2": "Norway",
+    "option_3": "Burma",
+    "option_4": "Canada",
+    "correct_index": "Burma"
+  },
+  {
+    "id": 4162,
+    "question": "Who wrote the essay «Why I Write» (1946)?",
+    "option_1": "Stephen King",
+    "option_2": "Dan Brown",
+    "option_3": "Paulo Coelho",
+    "option_4": "George Orwell",
+    "correct_index": "George Orwell"
+  },
+  {
+    "id": 4163,
+    "question": "Who wrote the essay «The Rebel» (1951)?",
+    "option_1": "Albert Camus",
+    "option_2": "J. R. R. Tolkien",
+    "option_3": "Jules Verne",
+    "option_4": "Agatha Christie",
+    "correct_index": "Albert Camus"
+  },
+  {
+    "id": 4164,
+    "question": "Which issue does Albert Camus set out at the beginning of the essay «The Myth of Sisyphus» as the only truly serious philosophical problem?",
+    "option_1": "The weather",
+    "option_2": "Taxation",
+    "option_3": "The existence of aliens",
+    "option_4": "Suicide",
+    "correct_index": "Suicide"
+  },
+  {
+    "id": 4165,
+    "question": "Which writer wrote the book «The Second Sex» (1949)?",
+    "option_1": "Beatrix Potter",
+    "option_2": "Simone de Beauvoir",
+    "option_3": "Enid Blyton",
+    "option_4": "Agatha Christie",
+    "correct_index": "Simone de Beauvoir"
+  },
+  {
+    "id": 4166,
+    "question": "«One is not born, but rather becomes, a woman.» From which book is this famous phrase?",
+    "option_1": "«The Little Prince»",
+    "option_2": "«The Count of Monte Cristo»",
+    "option_3": "«Les Misérables»",
+    "option_4": "«The Second Sex»",
+    "correct_index": "«The Second Sex»"
+  },
+  {
+    "id": 4167,
+    "question": "In how many volumes was Simone de Beauvoir's book «The Second Sex» published in 1949?",
+    "option_1": "Twelve",
+    "option_2": "Two",
+    "option_3": "Forty",
+    "option_4": "Twenty",
+    "correct_index": "Two"
+  },
+  {
+    "id": 4168,
+    "question": "Which Frenchman wrote the essay «The Death of the Author» (1967)?",
+    "option_1": "Roland Barthes",
+    "option_2": "Victor Hugo",
+    "option_3": "Jules Verne",
+    "option_4": "Alexandre Dumas",
+    "correct_index": "Roland Barthes"
+  },
+  {
+    "id": 4169,
+    "question": "Who wrote the book «Mythologies» (1957), which analyses «myths» of mass culture?",
+    "option_1": "Jules Verne",
+    "option_2": "Roland Barthes",
+    "option_3": "Roald Dahl",
+    "option_4": "Rick Riordan",
+    "correct_index": "Roland Barthes"
+  },
+  {
+    "id": 4170,
+    "question": "How was Roland Barthes fatally injured in 1980?",
+    "option_1": "In an earthquake",
+    "option_2": "In a shipwreck",
+    "option_3": "In a plane crash",
+    "option_4": "He was hit by a van in Paris",
+    "correct_index": "He was hit by a van in Paris"
+  },
+  {
+    "id": 4171,
+    "question": "Which American woman wrote the essay «Notes on 'Camp'» (1964)?",
+    "option_1": "Louisa May Alcott",
+    "option_2": "Harper Lee",
+    "option_3": "Emily Dickinson",
+    "option_4": "Susan Sontag",
+    "correct_index": "Susan Sontag"
+  },
+  {
+    "id": 4172,
+    "question": "Which American essayist wrote the book «On Photography» (1977)?",
+    "option_1": "Susan Sontag",
+    "option_2": "Mary Shelley",
+    "option_3": "Beatrix Potter",
+    "option_4": "Jane Austen",
+    "correct_index": "Susan Sontag"
+  },
+  {
+    "id": 4173,
+    "question": "Which American writer wrote the book «The Year of Magical Thinking» (2005)?",
+    "option_1": "Danielle Steel",
+    "option_2": "Stephenie Meyer",
+    "option_3": "Joan Didion",
+    "option_4": "J. K. Rowling",
+    "correct_index": "Joan Didion"
+  },
+  {
+    "id": 4174,
+    "question": "What is the subject of Joan Didion's book «The Year of Magical Thinking» (2005)?",
+    "option_1": "A journey to the Moon",
+    "option_2": "The history of magic in the Middle Ages",
+    "option_3": "Her grief after the sudden death of her husband",
+    "option_4": "A tour of Italy",
+    "correct_index": "Her grief after the sudden death of her husband"
+  },
+  {
+    "id": 4175,
+    "question": "In which US state was the essayist Joan Didion born?",
+    "option_1": "Hawaii",
+    "option_2": "California",
+    "option_3": "North Dakota",
+    "option_4": "Alaska",
+    "correct_index": "California"
+  },
+  {
+    "id": 4176,
+    "question": "Which thinker coined the phrase «the banality of evil»?",
+    "option_1": "Beatrix Potter",
+    "option_2": "Jane Austen",
+    "option_3": "Enid Blyton",
+    "option_4": "Hannah Arendt",
+    "correct_index": "Hannah Arendt"
+  },
+  {
+    "id": 4177,
+    "question": "For which magazine did Hannah Arendt cover the trial of Adolf Eichmann in Jerusalem?",
+    "option_1": "Vogue",
+    "option_2": "National Geographic",
+    "option_3": "Mad",
+    "option_4": "The New Yorker",
+    "correct_index": "The New Yorker"
+  },
+  {
+    "id": 4178,
+    "question": "In which country was Hannah Arendt born in 1906?",
+    "option_1": "Germany",
+    "option_2": "Japan",
+    "option_3": "Australia",
+    "option_4": "Brazil",
+    "correct_index": "Germany"
+  },
+  {
+    "id": 4179,
+    "question": "Who wrote the book «Orientalism» (1978)?",
+    "option_1": "Stephen King",
+    "option_2": "Ken Follett",
+    "option_3": "Edward Said",
+    "option_4": "Dan Brown",
+    "correct_index": "Edward Said"
+  },
+  {
+    "id": 4180,
+    "question": "In which city was Edward Said, author of the book «Orientalism», born in 1935?",
+    "option_1": "Tokyo",
+    "option_2": "Jerusalem",
+    "option_3": "Rio de Janeiro",
+    "option_4": "Stockholm",
+    "correct_index": "Jerusalem"
+  },
+  {
+    "id": 4181,
+    "question": "Which Mexican poet wrote the essay «The Labyrinth of Solitude» (1950)?",
+    "option_1": "Stephen King",
+    "option_2": "Octavio Paz",
+    "option_3": "Dan Brown",
+    "option_4": "Jules Verne",
+    "correct_index": "Octavio Paz"
+  },
+  {
+    "id": 4182,
+    "question": "Which people's identity does Octavio Paz examine in the essay «The Labyrinth of Solitude»?",
+    "option_1": "The Norwegians",
+    "option_2": "The Japanese",
+    "option_3": "The Mexicans",
+    "option_4": "The Australians",
+    "correct_index": "The Mexicans"
+  },
+  {
+    "id": 4183,
+    "question": "Which distinction did Octavio Paz, author of the essay «The Labyrinth of Solitude», receive in 1990?",
+    "option_1": "The Booker Prize",
+    "option_2": "The Nobel Prize in Literature",
+    "option_3": "The Pulitzer Prize for Poetry",
+    "option_4": "The Hugo Award",
+    "correct_index": "The Nobel Prize in Literature"
+  },
+  {
+    "id": 4184,
+    "question": "Which Italian novelist wrote «Six Memos for the Next Millennium», lectures on the literature of the next millennium?",
+    "option_1": "Paulo Coelho",
+    "option_2": "Stephen King",
+    "option_3": "J. K. Rowling",
+    "option_4": "Italo Calvino",
+    "correct_index": "Italo Calvino"
+  },
+  {
+    "id": 4185,
+    "question": "Why did Italo Calvino never deliver the lectures he was preparing for Harvard («Six Memos for the Next Millennium»)?",
+    "option_1": "Censorship banned them",
+    "option_2": "He died in 1985, before he could deliver them",
+    "option_3": "He lost them in a shipwreck",
+    "option_4": "He lost them in a fire",
+    "correct_index": "He died in 1985, before he could deliver them"
+  },
+  {
+    "id": 4186,
+    "question": "Which of the following is **NOT** a theme of Italo Calvino's lectures «Six Memos for the Next Millennium»?",
+    "option_1": "Fame",
+    "option_2": "Exactitude",
+    "option_3": "Quickness",
+    "option_4": "Lightness",
+    "correct_index": "Fame"
+  },
+  {
+    "id": 4187,
+    "question": "Which humanist wrote the satirical essay «The Praise of Folly» (1511)?",
+    "option_1": "Mark Twain",
+    "option_2": "Desiderius Erasmus",
+    "option_3": "Charles Dickens",
+    "option_4": "Lewis Carroll",
+    "correct_index": "Desiderius Erasmus"
+  },
+  {
+    "id": 4188,
+    "question": "In which language did Desiderius Erasmus write «The Praise of Folly»?",
+    "option_1": "Latin",
+    "option_2": "Russian",
+    "option_3": "Arabic",
+    "option_4": "Japanese",
+    "correct_index": "Latin"
+  },
+  {
+    "id": 4189,
+    "question": "Which city did the humanist Desiderius Erasmus, author of «The Praise of Folly», come from?",
+    "option_1": "Moscow",
+    "option_2": "Madrid",
+    "option_3": "Rotterdam",
+    "option_4": "Athens",
+    "correct_index": "Rotterdam"
+  },
+  {
+    "id": 4190,
+    "question": "Which 17th-century French philosopher and mathematician wrote the «Pensées», published after his death?",
+    "option_1": "Alexandre Dumas",
+    "option_2": "Victor Hugo",
+    "option_3": "Blaise Pascal",
+    "option_4": "Jules Verne",
+    "correct_index": "Blaise Pascal"
+  },
+  {
+    "id": 4191,
+    "question": "In which scientific field was Blaise Pascal, author of the «Pensées», a pioneer?",
+    "option_1": "Mathematics and probability theory",
+    "option_2": "Shipbuilding",
+    "option_3": "Painting",
+    "option_4": "Musical composition",
+    "correct_index": "Mathematics and probability theory"
+  },
+  {
+    "id": 4192,
+    "question": "Who wrote the book «A Vindication of the Rights of Woman» in 1792?",
+    "option_1": "Beatrix Potter",
+    "option_2": "Mary Wollstonecraft",
+    "option_3": "Agatha Christie",
+    "option_4": "J. K. Rowling",
+    "correct_index": "Mary Wollstonecraft"
+  },
+  {
+    "id": 4193,
+    "question": "In which city was Mary Wollstonecraft, author of «A Vindication of the Rights of Woman», born in 1759?",
+    "option_1": "London",
+    "option_2": "Sydney",
+    "option_3": "Bombay",
+    "option_4": "New York",
+    "correct_index": "London"
+  },
+  {
+    "id": 4194,
+    "question": "Who wrote the essay «We Should All Be Feminists» (2014)?",
+    "option_1": "Jane Austen",
+    "option_2": "Chimamanda Ngozi Adichie",
+    "option_3": "Agatha Christie",
+    "option_4": "Beatrix Potter",
+    "correct_index": "Chimamanda Ngozi Adichie"
+  },
+  {
+    "id": 4195,
+    "question": "Which singer used excerpts from Chimamanda Ngozi Adichie's talk «We Should All Be Feminists» in the song «Flawless» (2013)?",
+    "option_1": "Beyoncé",
+    "option_2": "Shakira",
+    "option_3": "Madonna",
+    "option_4": "Adele",
+    "correct_index": "Beyoncé"
+  },
+  {
+    "id": 4196,
+    "question": "What did Chimamanda Ngozi Adichie's book «We Should All Be Feminists» (2014) grow out of?",
+    "option_1": "An animated film script",
+    "option_2": "An opera",
+    "option_3": "A talk she gave at a TEDx event",
+    "option_4": "A childhood diary of hers",
+    "correct_index": "A talk she gave at a TEDx event"
+  },
+  {
+    "id": 4197,
+    "question": "Which word was inspired by Rebecca Solnit's essay «Men Explain Things to Me» (2008)?",
+    "option_1": "«Mansplaining»",
+    "option_2": "«Binge-watching»",
+    "option_3": "«Emoji»",
+    "option_4": "«Selfie»",
+    "correct_index": "«Mansplaining»"
+  },
+  {
+    "id": 4198,
+    "question": "Which poet wrote the critical essay «Tradition and the Individual Talent» (1919)?",
+    "option_1": "Dan Brown",
+    "option_2": "Stephen King",
+    "option_3": "T. S. Eliot",
+    "option_4": "J. K. Rowling",
+    "correct_index": "T. S. Eliot"
+  },
+  {
+    "id": 4199,
+    "question": "Which writer wrote the essay «The Decay of Lying» (1891)?",
+    "option_1": "Oscar Wilde",
+    "option_2": "John Grisham",
+    "option_3": "Stephen King",
+    "option_4": "Dan Brown",
+    "correct_index": "Oscar Wilde"
+  },
+  {
+    "id": 4200,
+    "question": "From which writer did Francis Bacon borrow the word «essay»?",
+    "option_1": "Michel de Montaigne",
+    "option_2": "Jules Verne",
+    "option_3": "Victor Hugo",
+    "option_4": "Albert Camus",
+    "correct_index": "Michel de Montaigne"
+  },
+  {
+    "id": 4201,
+    "question": "About which friend does Michel de Montaigne write, in the essay «Of Friendship», that he loved him «because it was he, because it was I»?",
+    "option_1": "Étienne de La Boétie",
+    "option_2": "François Rabelais",
+    "option_3": "Pierre de Ronsard",
+    "option_4": "Joachim du Bellay",
+    "correct_index": "Étienne de La Boétie"
+  },
+  {
+    "id": 4202,
+    "question": "In which Shakespeare play does Gonzalo speak a passage inspired by Michel de Montaigne's essay «Of Cannibals»?",
+    "option_1": "«Romeo and Juliet»",
+    "option_2": "«Macbeth»",
+    "option_3": "«Hamlet»",
+    "option_4": "«The Tempest»",
+    "correct_index": "«The Tempest»"
+  },
+  {
+    "id": 4203,
+    "question": "How many essays did the first edition (1597) of Francis Bacon's «Essays» contain?",
+    "option_1": "Three",
+    "option_2": "One hundred",
+    "option_3": "Fifty-eight",
+    "option_4": "Ten",
+    "correct_index": "Ten"
+  },
+  {
+    "id": 4204,
+    "question": "Why did Francis Bacon lose the office of Lord Chancellor in 1621?",
+    "option_1": "He was accused of heresy",
+    "option_2": "He was accused of corruption",
+    "option_3": "He fled to Spain",
+    "option_4": "He fought a duel with the king",
+    "correct_index": "He was accused of corruption"
+  },
+  {
+    "id": 4205,
+    "question": "Which church office did Jonathan Swift hold in Dublin when he wrote «A Modest Proposal»?",
+    "option_1": "Abbot of a monastery in Scotland",
+    "option_2": "Bishop of London",
+    "option_3": "Dean of St Patrick's Cathedral",
+    "option_4": "Archbishop of Canterbury",
+    "correct_index": "Dean of St Patrick's Cathedral"
+  },
+  {
+    "id": 4206,
+    "question": "What name does Virginia Woolf give to Shakespeare's imaginary, equally gifted sister in the essay «A Room of One's Own»?",
+    "option_1": "Ophelia",
+    "option_2": "Judith",
+    "option_3": "Juliet",
+    "option_4": "Anne",
+    "correct_index": "Judith"
+  },
+  {
+    "id": 4207,
+    "question": "What annual income does Virginia Woolf consider necessary for a woman who writes, in the essay «A Room of One's Own»?",
+    "option_1": "500 pounds",
+    "option_2": "5,000 pounds",
+    "option_3": "50 pounds",
+    "option_4": "50,000 pounds",
+    "correct_index": "500 pounds"
+  },
+  {
+    "id": 4208,
+    "question": "Which address by Ralph Waldo Emerson (1837) declared the end of America's dependence on the learning of other lands?",
+    "option_1": "«Civil Disobedience»",
+    "option_2": "«The Philosophy of Composition»",
+    "option_3": "«The American Scholar»",
+    "option_4": "«The Poet of New England»",
+    "correct_index": "«The American Scholar»"
+  },
+  {
+    "id": 4209,
+    "question": "Under which title was Henry David Thoreau's essay, later known as «Civil Disobedience», originally published in 1849?",
+    "option_1": "«Walden»",
+    "option_2": "«Life Without Principle»",
+    "option_3": "«Slavery in Massachusetts»",
+    "option_4": "«Resistance to Civil Government»",
+    "correct_index": "«Resistance to Civil Government»"
+  },
+  {
+    "id": 4210,
+    "question": "How many «great motives» for writing does George Orwell list in the essay «Why I Write» (1946)?",
+    "option_1": "Two",
+    "option_2": "Four",
+    "option_3": "Ten",
+    "option_4": "Seven",
+    "correct_index": "Four"
+  },
+  {
+    "id": 4211,
+    "question": "What is the first of the motives for writing that George Orwell mentions in the essay «Why I Write»?",
+    "option_1": "Sheer egoism",
+    "option_2": "Religious faith",
+    "option_3": "Love of animals",
+    "option_4": "Patriotism",
+    "correct_index": "Sheer egoism"
+  },
+  {
+    "id": 4212,
+    "question": "With which friend did Albert Camus fall out after the publication of the essay «The Rebel» (1951)?",
+    "option_1": "Boris Vian",
+    "option_2": "André Gide",
+    "option_3": "Louis Aragon",
+    "option_4": "Jean-Paul Sartre",
+    "correct_index": "Jean-Paul Sartre"
+  },
+  {
+    "id": 4213,
+    "question": "Which journal did Simone de Beauvoir and Jean-Paul Sartre found in 1945?",
+    "option_1": "Les Temps modernes",
+    "option_2": "Paris Match",
+    "option_3": "Charlie Hebdo",
+    "option_4": "Tel Quel",
+    "correct_index": "Les Temps modernes"
+  },
+  {
+    "id": 4214,
+    "question": "Which German thinker wrote the essay «The Work of Art in the Age of Mechanical Reproduction» (1935)?",
+    "option_1": "Thomas Mann",
+    "option_2": "Walter Benjamin",
+    "option_3": "Hermann Hesse",
+    "option_4": "Theodor W. Adorno",
+    "correct_index": "Walter Benjamin"
+  },
+  {
+    "id": 4215,
+    "question": "Which French car does Roland Barthes analyse in a piece in his book «Mythologies»?",
+    "option_1": "The Simca Aronde",
+    "option_2": "The Citroën DS",
+    "option_3": "The Peugeot 403",
+    "option_4": "The Renault 4CV",
+    "correct_index": "The Citroën DS"
+  },
+  {
+    "id": 4216,
+    "question": "What was the birth surname of the essayist Susan Sontag?",
+    "option_1": "Goldsmith",
+    "option_2": "Rosenblatt",
+    "option_3": "Rosenberg",
+    "option_4": "Steinbeck",
+    "correct_index": "Rosenblatt"
+  },
+  {
+    "id": 4217,
+    "question": "For which of her books did Susan Sontag win the National Book Critics Circle Award?",
+    "option_1": "«On Photography»",
+    "option_2": "«Notes on 'Camp'»",
+    "option_3": "«The Volcano Lover»",
+    "option_4": "«Against Interpretation»",
+    "correct_index": "«On Photography»"
+  },
+  {
+    "id": 4218,
+    "question": "Who was Joan Didion's husband, whose death she recounts in the book «The Year of Magical Thinking»?",
+    "option_1": "Arthur Miller",
+    "option_2": "Raymond Carver",
+    "option_3": "John Gregory Dunne",
+    "option_4": "Ted Hughes",
+    "correct_index": "John Gregory Dunne"
+  },
+  {
+    "id": 4219,
+    "question": "Which award did Joan Didion's book «The Year of Magical Thinking» win in 2005?",
+    "option_1": "The Booker Prize",
+    "option_2": "The National Book Award (nonfiction)",
+    "option_3": "The Pulitzer Prize for History",
+    "option_4": "The Nobel Prize in Literature",
+    "correct_index": "The National Book Award (nonfiction)"
+  },
+  {
+    "id": 4220,
+    "question": "What was Joan Didion's book «The Year of Magical Thinking» adapted into in 2007?",
+    "option_1": "A play on Broadway",
+    "option_2": "An animated film",
+    "option_3": "An opera",
+    "option_4": "A West End musical",
+    "correct_index": "A play on Broadway"
+  },
+  {
+    "id": 4221,
+    "question": "To which journalistic movement does Joan Didion's first essay collection «Slouching Towards Bethlehem» (1968) belong?",
+    "option_1": "Magical realism",
+    "option_2": "The Beat Generation",
+    "option_3": "New Journalism",
+    "option_4": "The Nouveau roman",
+    "correct_index": "New Journalism"
+  },
+  {
+    "id": 4222,
+    "question": "Which book by Hannah Arendt (1951) established her reputation as a thinker?",
+    "option_1": "«The Revolt of the Masses»",
+    "option_2": "«The Open Society and Its Enemies»",
+    "option_3": "«The Origins of Totalitarianism»",
+    "option_4": "«The Road to Serfdom»",
+    "correct_index": "«The Origins of Totalitarianism»"
+  },
+  {
+    "id": 4223,
+    "question": "Which orchestra did Edward Said, literary theorist and professor of Comparative Literature, found in 1999 together with the conductor Daniel Barenboim?",
+    "option_1": "The London Symphony Orchestra",
+    "option_2": "The Concertgebouw",
+    "option_3": "The West–Eastern Divan Orchestra",
+    "option_4": "The Berliner Philharmoniker",
+    "correct_index": "The West–Eastern Divan Orchestra"
+  },
+  {
+    "id": 4224,
+    "question": "At which university did Edward Said, author of the book «Orientalism», teach literature?",
+    "option_1": "The Sorbonne",
+    "option_2": "Oxford",
+    "option_3": "Cairo University",
+    "option_4": "Columbia University in New York",
+    "correct_index": "Columbia University in New York"
+  },
+  {
+    "id": 4225,
+    "question": "Which major Spanish-language prize did Octavio Paz win in 1981, nine years before the Nobel?",
+    "option_1": "The Pulitzer Prize",
+    "option_2": "The Strega Prize",
+    "option_3": "The Cervantes Prize",
+    "option_4": "The Prix Goncourt",
+    "correct_index": "The Cervantes Prize"
+  },
+  {
+    "id": 4226,
+    "question": "Which of the six themes of «Six Memos for the Next Millennium» did Italo Calvino not manage to write?",
+    "option_1": "Lightness",
+    "option_2": "Multiplicity",
+    "option_3": "Consistency",
+    "option_4": "Exactitude",
+    "correct_index": "Consistency"
+  },
+  {
+    "id": 4227,
+    "question": "Which friend does Desiderius Erasmus «tease» with the title «Moriae encomium» («The Praise of Folly»)?",
+    "option_1": "Martin Luther",
+    "option_2": "Niccolò Machiavelli",
+    "option_3": "Thomas More",
+    "option_4": "Henry VIII",
+    "correct_index": "Thomas More"
+  },
+  {
+    "id": 4228,
+    "question": "Which well-known argument for belief in God is contained in Blaise Pascal's «Pensées»?",
+    "option_1": "The «wager»",
+    "option_2": "The «categorical imperative»",
+    "option_3": "«Occam's razor»",
+    "option_4": "The «watchmaker argument»",
+    "correct_index": "The «wager»"
+  },
+  {
+    "id": 4229,
+    "question": "When were Blaise Pascal's «Pensées» published?",
+    "option_1": "In 1789, during the French Revolution",
+    "option_2": "In 1900, for his 300th anniversary",
+    "option_3": "In 1670, after his death",
+    "option_4": "In 1623, the year he was born",
+    "correct_index": "In 1670, after his death"
+  },
+  {
+    "id": 4230,
+    "question": "Which famous writer was the daughter of Mary Wollstonecraft, author of «A Vindication of the Rights of Woman»?",
+    "option_1": "Emily Brontë",
+    "option_2": "Mary Shelley",
+    "option_3": "George Eliot",
+    "option_4": "Jane Austen",
+    "correct_index": "Mary Shelley"
+  },
+  {
+    "id": 4231,
+    "question": "To whom was Émile Zola's open letter «J'accuse…!» (1898) addressed?",
+    "option_1": "Captain Alfred Dreyfus",
+    "option_2": "Emperor Napoleon III",
+    "option_3": "Félix Faure, President of France",
+    "option_4": "Pope Leo XIII",
+    "correct_index": "Félix Faure, President of France"
+  },
+  {
+    "id": 4232,
+    "question": "Where did Émile Zola flee to avoid imprisonment after his conviction over «J'accuse…!»?",
+    "option_1": "The USA",
+    "option_2": "Switzerland",
+    "option_3": "Italy",
+    "option_4": "England",
+    "correct_index": "England"
+  },
+  {
+    "id": 4233,
+    "question": "To whom was Martin Luther King's «Letter from Birmingham Jail» (1963) addressed?",
+    "option_1": "President Kennedy",
+    "option_2": "Harvard students",
+    "option_3": "His fellow clergymen",
+    "option_4": "His wife",
+    "correct_index": "His fellow clergymen"
+  },
+  {
+    "id": 4234,
+    "question": "Which critical term did T. S. Eliot introduce in the essay «Hamlet and His Problems» (1919)?",
+    "option_1": "The «willing suspension of disbelief»",
+    "option_2": "The «objective correlative»",
+    "option_3": "The «stream of consciousness»",
+    "option_4": "«Negative capability»",
+    "correct_index": "The «objective correlative»"
+  },
+  {
+    "id": 4235,
+    "question": "In which magazine was T. S. Eliot's essay «Tradition and the Individual Talent» first published in 1919?",
+    "option_1": "The Egoist",
+    "option_2": "Punch",
+    "option_3": "The Strand Magazine",
+    "option_4": "The Criterion",
+    "correct_index": "The Egoist"
+  },
+  {
+    "id": 4236,
+    "question": "What form does Oscar Wilde's essay «The Decay of Lying» take?",
+    "option_1": "A letter to his mother",
+    "option_2": "A dialogue between two friends, Cyril and Vivian",
+    "option_3": "A poem in thirty stanzas",
+    "option_4": "A prison diary",
+    "correct_index": "A dialogue between two friends, Cyril and Vivian"
+  },
+  {
+    "id": 4237,
+    "question": "Which publishing house, run by Virginia Woolf herself and her husband Leonard, published the essay «A Room of One's Own» in 1929?",
+    "option_1": "Macmillan",
+    "option_2": "Penguin Books",
+    "option_3": "Faber and Faber",
+    "option_4": "The Hogarth Press",
+    "correct_index": "The Hogarth Press"
   }
 ]
