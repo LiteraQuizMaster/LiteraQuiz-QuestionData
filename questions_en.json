@@ -272,7 +272,7 @@
   {
     "id": 48,
     "question": "Which Italian playwright wrote the play **\"The Accidental Death of an Anarchist\"**?",
-    "option_1": "Sergio Benelli",
+    "option_1": "Sem Benelli",
     "option_2": "Dario Fo",
     "option_3": "Luigi Pirandello",
     "option_4": "Ugo Betti",
@@ -24433,5 +24433,419 @@
     "option_3": "Faber and Faber",
     "option_4": "The Hogarth Press",
     "correct_index": "The Hogarth Press"
+  },
+  {
+    "id": 4238,
+    "question": "Who prophesy to the hero that he will become king in William Shakespeare's tragedy «Macbeth»?",
+    "option_1": "Three fairies",
+    "option_2": "Three witches",
+    "option_3": "Two nuns",
+    "option_4": "His daughters",
+    "correct_index": "Three witches"
+  },
+  {
+    "id": 4239,
+    "question": "Which Italian author wrote the political treatise «The Prince»?",
+    "option_1": "Giovanni Boccaccio",
+    "option_2": "Umberto Eco",
+    "option_3": "Niccolò Machiavelli",
+    "option_4": "Dante Alighieri",
+    "correct_index": "Niccolò Machiavelli"
+  },
+  {
+    "id": 4240,
+    "question": "What does Baron Munchausen ride through the air in one of the best-known tales of Rudolf Erich Raspe's «The Surprising Adventures of Baron Munchausen» (1785)?",
+    "option_1": "A cannonball",
+    "option_2": "A magic carpet",
+    "option_3": "A dragon",
+    "option_4": "A broomstick",
+    "correct_index": "A cannonball"
+  },
+  {
+    "id": 4241,
+    "question": "Which novel by Samuel Richardson is parodied in «Shamela» (1741), a work attributed to Henry Fielding?",
+    "option_1": "«Moll Flanders»",
+    "option_2": "«Clarissa»",
+    "option_3": "«Pamela»",
+    "option_4": "«Tristram Shandy»",
+    "correct_index": "«Pamela»"
+  },
+  {
+    "id": 4242,
+    "question": "Which sense had John Milton lost by the time he composed the epic «Paradise Lost»?",
+    "option_1": "Taste",
+    "option_2": "Smell",
+    "option_3": "Sight",
+    "option_4": "Hearing",
+    "correct_index": "Sight"
+  },
+  {
+    "id": 4243,
+    "question": "Where does Squire Allworthy find the foundling baby at the beginning of Henry Fielding's novel «Tom Jones» (1749)?",
+    "option_1": "On the steps of a church",
+    "option_2": "In his bed",
+    "option_3": "In a boat on the river",
+    "option_4": "In his stable",
+    "correct_index": "In his bed"
+  },
+  {
+    "id": 4244,
+    "question": "Which navigator's voyage is narrated in the epic «The Lusiads» by Luís de Camões?",
+    "option_1": "Christopher Columbus",
+    "option_2": "Vasco da Gama",
+    "option_3": "Marco Polo",
+    "option_4": "James Cook",
+    "correct_index": "Vasco da Gama"
+  },
+  {
+    "id": 4245,
+    "question": "What must suitors do to marry the princess in Carlo Gozzi's play «Turandot» (1762)?",
+    "option_1": "Solve three riddles",
+    "option_2": "Slay a dragon",
+    "option_3": "Win a joust",
+    "option_4": "Give her a palace",
+    "correct_index": "Solve three riddles"
+  },
+  {
+    "id": 4246,
+    "question": "What position did Giacomo Casanova hold at the castle of Dux, in Bohemia, while writing his memoirs «The Story of My Life»?",
+    "option_1": "Librarian",
+    "option_2": "Gardener",
+    "option_3": "Fencing master",
+    "option_4": "Head cook",
+    "correct_index": "Librarian"
+  },
+  {
+    "id": 4247,
+    "question": "Which 17th-century French poet wrote verse «Fables», often drawing on Aesop?",
+    "option_1": "Jean de La Fontaine",
+    "option_2": "Jacques Prévert",
+    "option_3": "Charles Baudelaire",
+    "option_4": "Paul Verlaine",
+    "correct_index": "Jean de La Fontaine"
+  },
+  {
+    "id": 4248,
+    "question": "Which William Shakespeare character gives his name to Giuseppe Verdi's last opera (1893)?",
+    "option_1": "Richard III",
+    "option_2": "Falstaff",
+    "option_3": "Hamlet",
+    "option_4": "Prospero",
+    "correct_index": "Falstaff"
+  },
+  {
+    "id": 4249,
+    "question": "Which animal jumps into the old pond in the best-known haiku by the Japanese poet Matsuo Bashō?",
+    "option_1": "A dragonfly",
+    "option_2": "A frog",
+    "option_3": "A fish",
+    "option_4": "A duck",
+    "correct_index": "A frog"
+  },
+  {
+    "id": 4250,
+    "question": "Where is the heroine of Daniel Defoe's novel «Moll Flanders» (1722) born?",
+    "option_1": "In Newgate Prison, London",
+    "option_2": "In the Palace of Whitehall",
+    "option_3": "In a convent in France",
+    "option_4": "On a ship bound for America",
+    "correct_index": "In Newgate Prison, London"
+  },
+  {
+    "id": 4251,
+    "question": "What does Don Quixote think he sees when he attacks the windmills in Miguel de Cervantes's novel of the same name?",
+    "option_1": "Pirate ships",
+    "option_2": "Enemy castles",
+    "option_3": "Giants",
+    "option_4": "Dragons",
+    "correct_index": "Giants"
+  },
+  {
+    "id": 4252,
+    "question": "Which composer wrote the opera «The Marriage of Figaro» (1786), based on the comedy of the same name by Pierre Beaumarchais?",
+    "option_1": "Ludwig van Beethoven",
+    "option_2": "Wolfgang Amadeus Mozart",
+    "option_3": "Johann Sebastian Bach",
+    "option_4": "Frédéric Chopin",
+    "correct_index": "Wolfgang Amadeus Mozart"
+  },
+  {
+    "id": 4253,
+    "question": "Which French author directed the publication of the «Encyclopédie» (1751–1772), the great work of the Enlightenment?",
+    "option_1": "Jules Verne",
+    "option_2": "Victor Hugo",
+    "option_3": "Albert Camus",
+    "option_4": "Denis Diderot",
+    "correct_index": "Denis Diderot"
+  },
+  {
+    "id": 4254,
+    "question": "What is Utopia in Thomas More's work of the same name (1516)?",
+    "option_1": "A queen",
+    "option_2": "A ship",
+    "option_3": "A magic book",
+    "option_4": "An imaginary island",
+    "correct_index": "An imaginary island"
+  },
+  {
+    "id": 4255,
+    "question": "In which city was Jean-Jacques Rousseau, author of «The Social Contract» and «Confessions», born?",
+    "option_1": "Paris",
+    "option_2": "Vienna",
+    "option_3": "Geneva",
+    "option_4": "Brussels",
+    "correct_index": "Geneva"
+  },
+  {
+    "id": 4256,
+    "question": "What are the two heroes of François Rabelais's «Gargantua and Pantagruel»?",
+    "option_1": "Wizards",
+    "option_2": "Giants",
+    "option_3": "Pirates",
+    "option_4": "Dwarfs",
+    "correct_index": "Giants"
+  },
+  {
+    "id": 4257,
+    "question": "Whom does God banish from the Garden of Eden in John Milton's epic «Paradise Lost»?",
+    "option_1": "Cain and Abel",
+    "option_2": "Adam and Eve",
+    "option_3": "Noah and his sons",
+    "option_4": "Samson and Delilah",
+    "correct_index": "Adam and Eve"
+  },
+  {
+    "id": 4258,
+    "question": "How does «Little Red Riding Hood» end in Charles Perrault's version (1697)?",
+    "option_1": "A hunter saves the girl",
+    "option_2": "The girl marries a prince",
+    "option_3": "The wolf eats the girl",
+    "option_4": "The wolf befriends the grandmother",
+    "correct_index": "The wolf eats the girl"
+  },
+  {
+    "id": 4259,
+    "question": "Why does King Basilio keep his son Segismundo imprisoned in a tower in Pedro Calderón de la Barca's drama «Life Is a Dream»?",
+    "option_1": "Because he fell in love with a peasant girl",
+    "option_2": "Because he refused to fight",
+    "option_3": "Because a prophecy said he would be a tyrant",
+    "option_4": "Because he stole the crown",
+    "correct_index": "Because a prophecy said he would be a tyrant"
+  },
+  {
+    "id": 4260,
+    "question": "What is unusual about the island of Laputa in Jonathan Swift's novel «Gulliver's Travels»?",
+    "option_1": "It flies through the air",
+    "option_2": "It sinks every night",
+    "option_3": "It sits on the back of a whale",
+    "option_4": "It is made of ice",
+    "correct_index": "It flies through the air"
+  },
+  {
+    "id": 4261,
+    "question": "Where does the knight Astolfo travel to recover Orlando's lost wits in Ludovico Ariosto's epic «Orlando Furioso»?",
+    "option_1": "To Atlantis",
+    "option_2": "To the Moon",
+    "option_3": "To the top of Olympus",
+    "option_4": "To the bottom of the sea",
+    "correct_index": "To the Moon"
+  },
+  {
+    "id": 4262,
+    "question": "Which animal's head does Bottom the weaver magically acquire in William Shakespeare's comedy «A Midsummer Night's Dream»?",
+    "option_1": "A rooster's",
+    "option_2": "A wolf's",
+    "option_3": "A donkey's",
+    "option_4": "A deer's",
+    "correct_index": "A donkey's"
+  },
+  {
+    "id": 4263,
+    "question": "What does a baron steal from the beautiful Belinda in Alexander Pope's satirical poem «The Rape of the Lock»?",
+    "option_1": "A love letter",
+    "option_2": "A pearl necklace",
+    "option_3": "Her portrait",
+    "option_4": "A lock of her hair",
+    "correct_index": "A lock of her hair"
+  },
+  {
+    "id": 4264,
+    "question": "Which literary genre is the anonymous Spanish work «Lazarillo de Tormes» (1554) considered to have started?",
+    "option_1": "The picaresque novel",
+    "option_2": "The gothic novel",
+    "option_3": "The detective novel",
+    "option_4": "The chivalric epic",
+    "correct_index": "The picaresque novel"
+  },
+  {
+    "id": 4265,
+    "question": "Of which city is the magician Prospero the rightful duke in William Shakespeare's play «The Tempest»?",
+    "option_1": "Verona",
+    "option_2": "Florence",
+    "option_3": "Milan",
+    "option_4": "Venice",
+    "correct_index": "Milan"
+  },
+  {
+    "id": 4266,
+    "question": "Which country's national epic is the poem «The Lusiads» (1572) by Luís de Camões considered to be?",
+    "option_1": "Spain's",
+    "option_2": "Poland's",
+    "option_3": "Italy's",
+    "option_4": "Portugal's",
+    "correct_index": "Portugal's"
+  },
+  {
+    "id": 4267,
+    "question": "What is the only rule of the Abbey of Thélème in François Rabelais's «Gargantua»?",
+    "option_1": "«Prayer and work»",
+    "option_2": "«Nothing in excess»",
+    "option_3": "«Silence and fasting»",
+    "option_4": "«Do what thou wilt»",
+    "correct_index": "«Do what thou wilt»"
+  },
+  {
+    "id": 4268,
+    "question": "Which composer wrote the opera «Manon Lescaut» (1893), based on the novel of the same name by Abbé Prévost?",
+    "option_1": "Richard Wagner",
+    "option_2": "Georges Bizet",
+    "option_3": "Giuseppe Verdi",
+    "option_4": "Giacomo Puccini",
+    "correct_index": "Giacomo Puccini"
+  },
+  {
+    "id": 4269,
+    "question": "What is the occupation of Mirandolina, the heroine of Carlo Goldoni's comedy «The Mistress of the Inn» (1753)?",
+    "option_1": "Seamstress",
+    "option_2": "Innkeeper",
+    "option_3": "Cook",
+    "option_4": "Singer",
+    "correct_index": "Innkeeper"
+  },
+  {
+    "id": 4270,
+    "question": "Why does the hero of Daniel Defoe's novel «Robinson Crusoe» name his companion Friday?",
+    "option_1": "Because the name was carved on a tree",
+    "option_2": "Because he saved him on a Friday",
+    "option_3": "Because that was the name of his ship",
+    "option_4": "Because that was his father's name",
+    "correct_index": "Because he saved him on a Friday"
+  },
+  {
+    "id": 4271,
+    "question": "Which English author coined the word «utopia» as the title of a work published in 1516?",
+    "option_1": "Thomas More",
+    "option_2": "Charles Dickens",
+    "option_3": "Oscar Wilde",
+    "option_4": "George Orwell",
+    "correct_index": "Thomas More"
+  },
+  {
+    "id": 4272,
+    "question": "Which William Shakespeare comedy is the teen film «10 Things I Hate About You» (1999), starring Heath Ledger and Julia Stiles, based on?",
+    "option_1": "«A Midsummer Night's Dream»",
+    "option_2": "«The Merchant of Venice»",
+    "option_3": "«Twelfth Night»",
+    "option_4": "«The Taming of the Shrew»",
+    "correct_index": "«The Taming of the Shrew»"
+  },
+  {
+    "id": 4273,
+    "question": "What is the resourceful Figaro's occupation in Seville in the first comedy (1775) of Pierre Beaumarchais's trilogy?",
+    "option_1": "Soldier",
+    "option_2": "Cook",
+    "option_3": "Barber",
+    "option_4": "Doctor",
+    "correct_index": "Barber"
+  },
+  {
+    "id": 4274,
+    "question": "What does Viola do after the shipwreck in order to enter Duke Orsino's service in William Shakespeare's comedy «Twelfth Night»?",
+    "option_1": "She claims to be a princess",
+    "option_2": "She poses as a fortune teller",
+    "option_3": "She pretends to be mute",
+    "option_4": "She disguises herself as a man",
+    "correct_index": "She disguises herself as a man"
+  },
+  {
+    "id": 4275,
+    "question": "Which of the following fairy tales is **NOT** included in Charles Perrault's collection «Stories or Tales from Past Times» (1697)?",
+    "option_1": "«Cinderella»",
+    "option_2": "«Snow White»",
+    "option_3": "«Puss in Boots»",
+    "option_4": "«Little Red Riding Hood»",
+    "correct_index": "«Snow White»"
+  },
+  {
+    "id": 4276,
+    "question": "Which animal do the Houyhnhnms, the rational beings the hero meets on the last voyage of Jonathan Swift's novel «Gulliver's Travels», resemble?",
+    "option_1": "A lion",
+    "option_2": "A monkey",
+    "option_3": "An owl",
+    "option_4": "A horse",
+    "correct_index": "A horse"
+  },
+  {
+    "id": 4277,
+    "question": "In which Italian city is William Shakespeare's tragedy «Romeo and Juliet» mainly set?",
+    "option_1": "Naples",
+    "option_2": "Palermo",
+    "option_3": "Rome",
+    "option_4": "Verona",
+    "correct_index": "Verona"
+  },
+  {
+    "id": 4278,
+    "question": "What characterises the inhabitants of Brobdingnag in Jonathan Swift's novel «Gulliver's Travels»?",
+    "option_1": "They are giants",
+    "option_2": "They have wings",
+    "option_3": "They are invisible",
+    "option_4": "They live under water",
+    "correct_index": "They are giants"
+  },
+  {
+    "id": 4279,
+    "question": "How many years does the shipwrecked hero of Daniel Defoe's novel «Robinson Crusoe» (1719) spend on the island?",
+    "option_1": "28",
+    "option_2": "12",
+    "option_3": "4",
+    "option_4": "50",
+    "correct_index": "28"
+  },
+  {
+    "id": 4280,
+    "question": "From which allegorical work by John Bunyan did William Makepeace Thackeray borrow the title of his novel «Vanity Fair»?",
+    "option_1": "«The Life and Death of Mr Badman»",
+    "option_2": "«The Pilgrim's Progress»",
+    "option_3": "«The Holy War»",
+    "option_4": "«Grace Abounding»",
+    "correct_index": "«The Pilgrim's Progress»"
+  },
+  {
+    "id": 4281,
+    "question": "To whom does the heroine confess that she loves another man in Madame de La Fayette's novel «The Princesse de Clèves» (1678)?",
+    "option_1": "Her sister",
+    "option_2": "The man she loves",
+    "option_3": "The king",
+    "option_4": "Her husband",
+    "correct_index": "Her husband"
+  },
+  {
+    "id": 4282,
+    "question": "What is the occupation of the fifteen-year-old heroine of Samuel Richardson's epistolary novel «Pamela» (1740)?",
+    "option_1": "Teacher",
+    "option_2": "Actress",
+    "option_3": "Maidservant",
+    "option_4": "Dressmaker",
+    "correct_index": "Maidservant"
+  },
+  {
+    "id": 4283,
+    "question": "Which novel is the first book the pupil is allowed to read in Jean-Jacques Rousseau's educational treatise «Emile» (1762)?",
+    "option_1": "«Candide»",
+    "option_2": "«Gulliver's Travels»",
+    "option_3": "«Don Quixote»",
+    "option_4": "«Robinson Crusoe»",
+    "correct_index": "«Robinson Crusoe»"
   }
 ]
