@@ -110,7 +110,7 @@
   {
     "id": 24,
     "question": "Which American author wrote the landmark work of the \"Jazz Age\", **The Great Gatsby**?",
-    "option_1": "Hemingway",
+    "option_1": "Ernest Hemingway",
     "option_2": "F. Scott Fitzgerald",
     "option_3": "William Faulkner",
     "option_4": "John Steinbeck",
@@ -163,7 +163,7 @@
   },
   {
     "id": 30,
-    "question": "In which book by Lewis Carroll does the character of the Cheshire Cat appear, with its enigmatic smile?",
+    "question": "In which book does the Cheshire Cat, with its enigmatic smile, appear?",
     "option_1": "Through the Looking-Glass",
     "option_2": "Alice's Adventures in Wonderland",
     "option_3": "The Hunting of the Snark",
@@ -472,7 +472,7 @@
     "question": "In which book do we meet the heroine Elizabeth Bennet, who must overcome her prejudices to recognise her love for Mr Darcy?",
     "option_1": "Sense and Sensibility",
     "option_2": "Pride and Prejudice",
-    "option_3": "Vanity Fair",
+    "option_3": "Emma",
     "option_4": "The Lady of the Camellias",
     "correct_index": "Pride and Prejudice"
   },
@@ -24847,5 +24847,50 @@
     "option_3": "«Don Quixote»",
     "option_4": "«Robinson Crusoe»",
     "correct_index": "«Robinson Crusoe»"
+  },
+  {
+    "id": 4284,
+    "question": "How did Rainer Maria Rilke's marriage to the sculptor Clara Westhoff turn out?",
+    "option_1": "They formally divorced in 1902.",
+    "option_2": "They lived apart from 1902, without divorcing.",
+    "option_3": "They stayed together until his death.",
+    "option_4": "They divorced and later remarried.",
+    "correct_index": "They lived apart from 1902, without divorcing."
+  },
+  {
+    "id": 4285,
+    "question": "In Jeanne-Marie Leprince de Beaumont's fairy tale «Beauty and the Beast», what gift does Beauty ask her father for when he leaves on a journey?",
+    "option_1": "A rose",
+    "option_2": "A mirror",
+    "option_3": "A gold ring",
+    "option_4": "A pair of slippers",
+    "correct_index": "A rose"
+  },
+  {
+    "id": 4286,
+    "question": "What is the name of Don Quixote's horse in Miguel de Cervantes's novel «Don Quixote»?",
+    "option_1": "Bayard",
+    "option_2": "Pegasus",
+    "option_3": "Rocinante",
+    "option_4": "Bucephalus",
+    "correct_index": "Rocinante"
+  },
+  {
+    "id": 4287,
+    "question": "What is Lemuel Gulliver's first occupation aboard ships in Jonathan Swift's novel «Gulliver's Travels»?",
+    "option_1": "Surgeon",
+    "option_2": "Cook",
+    "option_3": "Cartographer",
+    "option_4": "Shipbuilder",
+    "correct_index": "Surgeon"
+  },
+  {
+    "id": 4288,
+    "question": "What is Gulliver's first name in Jonathan Swift's novel «Gulliver's Travels»?",
+    "option_1": "Samuel",
+    "option_2": "Christopher",
+    "option_3": "Lemuel",
+    "option_4": "Nathaniel",
+    "correct_index": "Lemuel"
   }
 ]
