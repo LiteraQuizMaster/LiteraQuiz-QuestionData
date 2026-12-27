@@ -633,7 +633,7 @@
     "id": 115,
     "question": "What is the first name of the Portuguese author Saramago (The Double, Blindness)?",
     "option_1": "José",
-    "option_2": "Alfonso",
+    "option_2": "Afonso",
     "option_3": "Manuel",
     "option_4": "Bernardo",
     "correct_index": "José"
@@ -660,7 +660,7 @@
     "id": 118,
     "question": "What is the first name of the Irish author Joyce (Dubliners, Ulysses)?",
     "option_1": "James",
-    "option_2": "Javelin",
+    "option_2": "Jaylen",
     "option_3": "Roland",
     "option_4": "Mark",
     "correct_index": "James"
@@ -775,7 +775,7 @@
   },
   {
     "id": 140,
-    "question": "The screenplay of which film, which has a direct connection to the philosopher Friedrich Nietzsche and was directed by the Hungarian Béla Tarr, was written by the Nobel laureate László Krasznahorkai?",
+    "question": "Which film by the Hungarian director Béla Tarr, directly connected to the philosopher Friedrich Nietzsche, was co-written by the Nobel laureate László Krasznahorkai?",
     "option_1": "The Turin Horse",
     "option_2": "War Horse",
     "option_3": "2001: A Space Odyssey",
@@ -858,14 +858,14 @@
     "id": 152,
     "question": "What is Quasimodo's fate at the end of the original book \"The Hunchback of Notre-Dame\" (not the Disney film)?",
     "option_1": "He becomes the new archdeacon",
-    "option_2": "He starves to death embracing the body of the dead Esmeralda",
+    "option_2": "He dies embracing the body of the dead Esmeralda",
     "option_3": "He leaves Paris forever",
     "option_4": "He is pardoned by the king",
-    "correct_index": "He starves to death embracing the body of the dead Esmeralda"
+    "correct_index": "He dies embracing the body of the dead Esmeralda"
   },
   {
     "id": 153,
-    "question": "How does Dante's \"Divine Comedy\" end (all three parts: Inferno, Purgatorio, Paradiso)? With which word do all three canticles close?",
+    "question": "With which word do all three parts (Inferno, Purgatorio, Paradiso) of Dante Alighieri's epic \"Divine Comedy\" end?",
     "option_1": "God",
     "option_2": "Love",
     "option_3": "Stars (Stelle)",
@@ -874,7 +874,7 @@
   },
   {
     "id": 154,
-    "question": "What is the last word Kurtz whispers in Joseph Conrad's \"Heart of Darkness\" before he dies?",
+    "question": "What are the last words Kurtz whispers before he dies in Joseph Conrad's novella \"Heart of Darkness\"?",
     "option_1": "Freedom",
     "option_2": "The horror! The horror!",
     "option_3": "Forgiveness",
@@ -892,7 +892,7 @@
   },
   {
     "id": 159,
-    "question": "Which of the following works does **NOT** belong to a trilogy by Samuel Beckett?",
+    "question": "Which of the following works does **NOT** belong to Samuel Beckett's trilogy?",
     "option_1": "Malone Dies",
     "option_2": "Molloy",
     "option_3": "Waiting for Godot",
@@ -1126,7 +1126,7 @@
   },
   {
     "id": 192,
-    "question": "What is Edgar Allan Poe's only novel?",
+    "question": "What is Edgar Allan Poe's only completed novel?",
     "option_1": "The Raven",
     "option_2": "The Murders in the Rue Morgue",
     "option_3": "The Gothic Cat",
@@ -1144,7 +1144,7 @@
   },
   {
     "id": 194,
-    "question": "What is the title of the poet Sylvia Plath's only prose work?",
+    "question": "What is the title of the poet Sylvia Plath's only novel?",
     "option_1": "The Glass World",
     "option_2": "The Bell Jar",
     "option_3": "The Glass Sphere",
@@ -1774,7 +1774,7 @@
   },
   {
     "id": 285,
-    "question": "Which of the following works by Dostoevsky is the latest chronologically?",
+    "question": "Which of the following novels by Fyodor Dostoevsky was published last?",
     "option_1": "The Idiot",
     "option_2": "The Brothers Karamazov",
     "option_3": "Demons",
@@ -1819,10 +1819,10 @@
   },
   {
     "id": 292,
-    "question": "What was the original, alternative title F. Scott Fitzgerald had given \"The Great Gatsby\"?",
+    "question": "Which of the following titles did F. Scott Fitzgerald propose for \"The Great Gatsby\" before it was published?",
     "option_1": "The Last Tycoon",
     "option_2": "Trimalchio in West Egg",
-    "option_3": "Under the Red & Blue",
+    "option_3": "Tender Is the Night",
     "option_4": "This Side of Paradise",
     "correct_index": "Trimalchio in West Egg"
   },
@@ -1873,10 +1873,10 @@
   },
   {
     "id": 298,
-    "question": "Which children's author was in reality a spy for British MI6 during the Second World War?",
+    "question": "Which children's author worked as a spy for a British MI6 network in the United States during the Second World War?",
     "option_1": "Lewis Carroll",
     "option_2": "Roald Dahl",
-    "option_3": "C. S. Lewis",
+    "option_3": "J. M. Barrie",
     "option_4": "A. A. Milne",
     "correct_index": "Roald Dahl"
   },
@@ -1909,7 +1909,7 @@
   },
   {
     "id": 308,
-    "question": "Besides the Bible and the Quran, which of the following books is among the top ten most-read books of the last 50 years?",
+    "question": "Which of the following books is on James Chapman's list of the ten most-read books of the last 50 years?",
     "option_1": "The Alchemist",
     "option_2": "One Hundred Years of Solitude",
     "option_3": "For Whom the Bell Tolls",
@@ -1963,7 +1963,7 @@
   },
   {
     "id": 315,
-    "question": "Which novel does Emmanouil Roidis refer to at the beginning of \"The Pope Joan\"?",
+    "question": "Characters from which novel does Emmanouil Roidis mention at the beginning of his novel \"Pope Joan\"?",
     "option_1": "The Three Musketeers",
     "option_2": "Les Misérables",
     "option_3": "The Count of Monte Cristo",
@@ -2206,7 +2206,7 @@
   },
   {
     "id": 347,
-    "question": "Who is the eccentric and embittered bride who wears her wedding dress for decades inside a half-ruined mansion in the same Dickens novel?",
+    "question": "Who is the eccentric and embittered bride who wears her wedding dress for decades inside a half-ruined mansion in Charles Dickens's novel \"Great Expectations\"?",
     "option_1": "Estella",
     "option_2": "Miss Havisham",
     "option_3": "Betsy",
@@ -2368,7 +2368,7 @@
   },
   {
     "id": 370,
-    "question": "How many women did Jean-Baptiste Grenouille kill in \"Perfume\", in order to steal each one's scent and create the perfume of \"love\"?",
+    "question": "In Patrick Süskind's novel \"Perfume\", how many girls does Jean-Baptiste Grenouille kill in total in the Grasse case, in order to steal their scent and create the perfect perfume?",
     "option_1": "33",
     "option_2": "25",
     "option_3": "100",
@@ -2377,7 +2377,7 @@
   },
   {
     "id": 372,
-    "question": "Which of the following works by Joseph Roth is the latest chronologically?",
+    "question": "Which of the following novels by Joseph Roth was published last?",
     "option_1": "The Radetzky March",
     "option_2": "Hotel Savoy",
     "option_3": "The Tale of the 1002nd Night",
@@ -2539,7 +2539,7 @@
   },
   {
     "id": 394,
-    "question": "How many were the \"Days of Sodom\" of the Marquis de Sade?",
+    "question": "How many days of Sodom are there in the title of the Marquis de Sade's well-known novel?",
     "option_1": "120",
     "option_2": "100",
     "option_3": "110",
@@ -2575,7 +2575,7 @@
   },
   {
     "id": 428,
-    "question": "How many lovers did Lady Chatterley ultimately have?",
+    "question": "How many lovers did Lady Chatterley take after her marriage, in D. H. Lawrence's novel \"Lady Chatterley's Lover\"?",
     "option_1": "1",
     "option_2": "2",
     "option_3": "None",
@@ -2602,7 +2602,7 @@
   },
   {
     "id": 431,
-    "question": "What was the name of Lady Chatterley in D. H. Lawrence's novel?",
+    "question": "What was Lady Chatterley's name before she married, in D. H. Lawrence's novel \"Lady Chatterley's Lover\"?",
     "option_1": "Constance Reid",
     "option_2": "Marguerite Gautier",
     "option_3": "Anna Sergeyevna von Diederichs",
@@ -2638,7 +2638,7 @@
   },
   {
     "id": 445,
-    "question": "Who wrote the **Lord of the Rings** trilogy?",
+    "question": "Who wrote the novel **\"The Lord of the Rings\"**?",
     "option_1": "J. R. R. Tolkien",
     "option_2": "Clive Staples Lewis",
     "option_3": "Frank Herbert",
@@ -2719,7 +2719,7 @@
   },
   {
     "id": 459,
-    "question": "**\"Madame Bovary\"** is the first novel by the French author...",
+    "question": "**\"Madame Bovary\"** is the first novel published by the French author...",
     "option_1": "Gustave Flaubert",
     "option_2": "Honoré de Balzac",
     "option_3": "Albert Camus",
@@ -2746,7 +2746,7 @@
   },
   {
     "id": 462,
-    "question": "**\"Dead Souls\"** is the only novel by the Russian...",
+    "question": "**\"Dead Souls\"** is a novel by the Russian author...",
     "option_1": "Nikolai Gogol",
     "option_2": "Alexander Pushkin",
     "option_3": "Fyodor Dostoevsky",
@@ -2759,7 +2759,7 @@
     "option_1": "The Adventures of Tom Sawyer",
     "option_2": "The Prince and the Pauper",
     "option_3": "A Connecticut Yankee in King Arthur's Court",
-    "option_4": "The Black Servant of Washington",
+    "option_4": "The Mysterious Stranger",
     "correct_index": "The Adventures of Tom Sawyer"
   },
   {
@@ -2920,7 +2920,7 @@
     "question": "Besides boxing, at what else was Sherlock Holmes excellent?",
     "option_1": "Fencing",
     "option_2": "Karate",
-    "option_3": "Jiu-jitsu",
+    "option_3": "Archery",
     "option_4": "Pankration",
     "correct_index": "Fencing"
   },
