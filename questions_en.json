@@ -2998,7 +2998,7 @@
   },
   {
     "id": 516,
-    "question": "How many lines in total make up Alexander Pushkin's verse novel **\"Eugene Onegin\"**?",
+    "question": "Approximately how many lines make up Alexander Pushkin's verse novel **\"Eugene Onegin\"**?",
     "option_1": "5446",
     "option_2": "10446",
     "option_3": "1446",
@@ -3052,7 +3052,7 @@
   },
   {
     "id": 526,
-    "question": "What was **Anna Karenina**'s patronymic?",
+    "question": "What were **Anna Karenina**'s first name and patronymic in Leo Tolstoy's novel of the same name?",
     "option_1": "Anna Arkadyevna",
     "option_2": "Anna Maslova",
     "option_3": "Anna Marmeladova",
@@ -3160,7 +3160,7 @@
   },
   {
     "id": 544,
-    "question": "Which is estimated to be the best-selling book of all time?",
+    "question": "Which of the following novels is often cited as the best-selling of all time?",
     "option_1": "Don Quixote",
     "option_2": "The Little Prince",
     "option_3": "Harry Potter and the Philosopher's Stone",
@@ -3214,7 +3214,7 @@
   },
   {
     "id": 556,
-    "question": "In which decade did the Surrealist movement emerge?",
+    "question": "In which decade was the Surrealist movement officially founded, with André Breton's first manifesto?",
     "option_1": "The 1920s",
     "option_2": "The 1930s",
     "option_3": "The 1910s",
@@ -3226,13 +3226,13 @@
     "question": "The Surrealist movement was strongly influenced by...",
     "option_1": "psychoanalysis",
     "option_2": "industry",
-    "option_3": "socialism",
+    "option_3": "classicism",
     "option_4": "antiquity",
     "correct_index": "psychoanalysis"
   },
   {
     "id": 558,
-    "question": "In this avant-garde movement, it is believed that man must escape everyday reality by using imagination, chance, dreams and the unconscious.",
+    "question": "Which avant-garde movement believed that man must escape everyday reality by using imagination, chance, dreams and the unconscious?",
     "option_1": "Surrealism",
     "option_2": "Symbolism",
     "option_3": "Modernism",
@@ -3250,7 +3250,7 @@
   },
   {
     "id": 560,
-    "question": "The characteristics of this movement are chiefly original combinations of words and the allusive use of language, the abolition of traditional form, rhyme and metre.",
+    "question": "Which movement is chiefly characterised by original combinations of words, the allusive use of language, and the abolition of traditional form, rhyme and metre?",
     "option_1": "Modernism",
     "option_2": "Romanticism",
     "option_3": "Parnassianism",
@@ -3259,7 +3259,7 @@
   },
   {
     "id": 576,
-    "question": "Which French author is the only one to have been awarded the Goncourt Prize twice (once under his real name and once under his pen name)?",
+    "question": "Which French author is the only one to have been awarded the Prix Goncourt twice (once under his well-known name and once under another pen name)?",
     "option_1": "Romain Gary",
     "option_2": "Michel Houellebecq",
     "option_3": "Andreï Makine",
@@ -3268,7 +3268,7 @@
   },
   {
     "id": 577,
-    "question": "What is the name of the ten-year-old narrator of Romain Gary's (Émile Ajar's) novel **\"La Vie devant soi\"** (The Life Before Us), for which Gary won his second Goncourt of his career?",
+    "question": "Romain Gary (Émile Ajar) won the second Prix Goncourt of his career with the novel **\"La Vie devant soi\"** (The Life Before Us). What is the name of its young narrator, who believes he is ten years old?",
     "option_1": "Momo",
     "option_2": "Romain",
     "option_3": "Félix",
@@ -3279,8 +3279,8 @@
     "id": 578,
     "question": "To which French author of Russian origin does the novel **\"The Archipelago of Another Life\"** belong?",
     "option_1": "Andreï Makine",
-    "option_2": "Elisa Triolet",
-    "option_3": "Vasily Grossman",
+    "option_2": "Elsa Triolet",
+    "option_3": "Nathalie Sarraute",
     "option_4": "Comtesse de Ségur",
     "correct_index": "Andreï Makine"
   },
@@ -3299,12 +3299,12 @@
     "option_1": "The Murders in the Rue Morgue, by Edgar Allan Poe",
     "option_2": "A Study in Scarlet, by Arthur Conan Doyle",
     "option_3": "The Mysterious Affair at Styles, by Agatha Christie",
-    "option_4": "Pietr-le-Letton, by Georges Simenon",
+    "option_4": "The Yellow Dog, by Georges Simenon",
     "correct_index": "The Murders in the Rue Morgue, by Edgar Allan Poe"
   },
   {
     "id": 592,
-    "question": "Which of the following detectives/inspectors is the oldest?",
+    "question": "Which of the following detectives/inspectors appeared first in literature?",
     "option_1": "Inspector Bécas",
     "option_2": "Hercule Poirot",
     "option_3": "Sherlock Holmes",
@@ -3317,7 +3317,7 @@
     "option_1": "the Dreyfus affair",
     "option_2": "the loss of Alsace",
     "option_3": "the French Third Republic",
-    "option_4": "the Green Commune",
+    "option_4": "the Paris Commune",
     "correct_index": "the Dreyfus affair"
   },
   {
@@ -3351,7 +3351,7 @@
     "id": 602,
     "question": "\"I am the last man... and until the end comes I will remain a man! No, I will not surrender!... I WILL NOT BECOME LIKE YOU!\" These are the final lines of the play...",
     "option_1": "Rhinoceros, by Ionesco",
-    "option_2": "The Rebel, by Camus",
+    "option_2": "Caligula, by Camus",
     "option_3": "An Enemy of the People, by Ibsen",
     "option_4": "No Exit, by Sartre",
     "correct_index": "Rhinoceros, by Ionesco"
@@ -3538,7 +3538,7 @@
   },
   {
     "id": 643,
-    "question": "In Milan Kundera's novel **The Unbearable Lightness of Being**, which Greek philosopher does the author invoke in the second chapter?",
+    "question": "In Milan Kundera's novel **The Unbearable Lightness of Being**, which Greek philosopher does the author invoke in the second chapter of Part One?",
     "option_1": "Pythagoras",
     "option_2": "Heraclitus",
     "option_3": "Parmenides",
@@ -3640,7 +3640,7 @@
     "question": "Which of the following novels was made into a film starring Nicolas Cage?",
     "option_1": "Butcher's Crossing",
     "option_2": "No Country for Old Men",
-    "option_3": "The Earth Turned Red",
+    "option_3": "Blood Meridian",
     "option_4": "The Lord of the Rings",
     "correct_index": "Butcher's Crossing"
   },
@@ -3691,7 +3691,7 @@
   },
   {
     "id": 674,
-    "question": "What is the name of Lolita, in Vladimir Nabokov's novel of the same name?",
+    "question": "What is Lolita's real name, in Vladimir Nabokov's novel of the same name?",
     "option_1": "Dolores",
     "option_2": "Catherine",
     "option_3": "Charlotte",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": 678,
-    "question": "In which fantasy novel do we encounter the term **\"The Music of the Ainur\"**?",
+    "question": "In which fantasy book do we encounter the term **\"The Music of the Ainur\"**?",
     "option_1": "The Silmarillion",
     "option_2": "Harry Potter and the Deathly Hallows",
     "option_3": "The Lion, the Witch and the Wardrobe",
@@ -3736,7 +3736,7 @@
   },
   {
     "id": 679,
-    "question": "In which fantasy novel will we meet **Lord Voldemort**?",
+    "question": "In which fantasy work will we meet **Lord Voldemort**?",
     "option_1": "The Harry Potter series",
     "option_2": "The Lord of the Rings trilogy",
     "option_3": "The Lord of the Two Worlds",
