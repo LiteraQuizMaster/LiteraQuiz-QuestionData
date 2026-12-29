@@ -3096,6 +3096,15 @@
     "correct_index": "The Child in the Tree of Christ"
   },
   {
+    "id": 532,
+    "question": "What is the fate of Inspector Javert in Victor Hugo's novel «Les Misérables»?",
+    "option_1": "He takes his own life",
+    "option_2": "He is killed by the rebel students",
+    "option_3": "He is imprisoned",
+    "option_4": "He founds a factory with Jean Valjean",
+    "correct_index": "He takes his own life"
+  },
+  {
     "id": 534,
     "question": "The novella \"Taras Bulba\" was written by the great author of Ukrainian origin...",
     "option_1": "Nikolai Gogol",
@@ -3193,6 +3202,15 @@
     "option_3": "The Ritual of Seven Veils",
     "option_4": "Skinny Legs and All",
     "correct_index": "Skinny Legs and All"
+  },
+  {
+    "id": 548,
+    "question": "Which American author wrote the novel «Tender Is the Night»?",
+    "option_1": "Francis Scott Fitzgerald",
+    "option_2": "Ray Bradbury",
+    "option_3": "Thomas Wolfe",
+    "option_4": "William Faulkner",
+    "correct_index": "Francis Scott Fitzgerald"
   },
   {
     "id": 549,
@@ -3508,6 +3526,15 @@
     "option_3": "William Faulkner",
     "option_4": "William Burroughs",
     "correct_index": "F. Scott Fitzgerald"
+  },
+  {
+    "id": 639,
+    "question": "Complete the title of Samuel Beckett's play: «Waiting for ____»",
+    "option_1": "Gordon",
+    "option_2": "Godot",
+    "option_3": "the Enemy",
+    "option_4": "the Weather",
+    "correct_index": "Godot"
   },
   {
     "id": 640,
@@ -3943,7 +3970,7 @@
   },
   {
     "id": 710,
-    "question": "What is the name of Don Quixote's young neighbour, with whom he is in love?",
+    "question": "What does Don Quixote call the peasant girl from the nearby village with whom he is in love?",
     "option_1": "Dulcinea",
     "option_2": "Rapunzel",
     "option_3": "Yolanda",
@@ -4234,13 +4261,13 @@
     "question": "Which fictional hero has been portrayed on the big screen by both Leonardo DiCaprio and Robert Redford?",
     "option_1": "Jay Gatsby",
     "option_2": "Romeo",
-    "option_3": "Jango",
+    "option_3": "Django",
     "option_4": "Ernest Burkhart",
     "correct_index": "Jay Gatsby"
   },
   {
     "id": 750,
-    "question": "Which Spanish playwright and poet did Miguel de Cervantes call \"the Phoenix of Wit\" and \"Monster of Nature\"?",
+    "question": "Which Spanish playwright and poet, also known as the \"Phoenix of Wit\", did Miguel de Cervantes call the \"Monster of Nature\"?",
     "option_1": "Garcilaso de la Vega",
     "option_2": "Lope de Vega",
     "option_3": "Federico García Lorca",
@@ -4305,14 +4332,14 @@
     "id": 761,
     "question": "Which great playwright's exact date of birth is unknown?",
     "option_1": "William Shakespeare",
-    "option_2": "Molière",
-    "option_3": "Lope de Vega",
+    "option_2": "Henrik Ibsen",
+    "option_3": "Victor Hugo",
     "option_4": "Pierre Corneille",
     "correct_index": "William Shakespeare"
   },
   {
     "id": 762,
-    "question": "What is the title of Walt Whitman's novel, discovered and published for the first time in 2017, almost 165 years after it was written?",
+    "question": "What is the title of the Walt Whitman novel that was published anonymously in 1852 and first published under his name in 2017?",
     "option_1": "The Life and Adventures of Jack Engle",
     "option_2": "The Life and Adventures of Alexis Zorbas",
     "option_3": "The Life and Adventures of Michael K",
@@ -4321,7 +4348,7 @@
   },
   {
     "id": 763,
-    "question": "What is the real name of the French author Édouard Louis, which also forms part of the title of his first book?",
+    "question": "Under what name was the French author Édouard Louis born, a name that also forms part of the title of his first book?",
     "option_1": "Eddy Bellegueule",
     "option_2": "Billy Budd",
     "option_3": "Jules Deleuze",
@@ -4384,7 +4411,7 @@
   },
   {
     "id": 770,
-    "question": "Contemporary crime-fiction genre from Latin America that focuses on violence and the corruption of power;",
+    "question": "What is the name of the contemporary Latin American crime-fiction genre that focuses on violence and the corruption of power?",
     "option_1": "Latin Noir",
     "option_2": "Nordic Noir",
     "option_3": "True crime",
@@ -4393,7 +4420,7 @@
   },
   {
     "id": 771,
-    "question": "**Héctor Belascoarán Shayne** is a hero and famous fictional detective created by which author of Latin noir literature?",
+    "question": "**Héctor Belascoarán Shayne** is the hero and famous private detective of which author of Latin noir literature?",
     "option_1": "Paco Ignacio Taibo II",
     "option_2": "Santiago Roncagliolo",
     "option_3": "Luis Sepúlveda",
@@ -4429,7 +4456,7 @@
   },
   {
     "id": 775,
-    "question": "In the film \"Strictly for Adults\", the heroine of the film \"The End of Passion\" directed by Dadakaridis and Papaspiliopoulos combines elements from Euripides' Phaedra, Emma Bovary and...",
+    "question": "In the film \"Strictly for Adults\", two young directors (Pygmalion Dadakaridis and Odysseas Papaspiliopoulos) shoot the film \"The End of Passion\", about the tragic loves of three heroines. Two of them are Phaedra and Emma Bovary. Who is the third?",
     "option_1": "Anna Karenina",
     "option_2": "Jane Eyre",
     "option_3": "Elizabeth Bennet",
@@ -4546,7 +4573,7 @@
   },
   {
     "id": 788,
-    "question": "\"A story has no beginning or end: arbitrarily one chooses that moment of experience from which to look back or from which to look ahead,\" writes Graham Greene in the landmark love story...",
+    "question": "\"A story has no beginning or end: arbitrarily one chooses that moment of experience from which to look back or from which to look ahead.\" In which landmark love story does Graham Greene write this?",
     "option_1": "The End of the Affair",
     "option_2": "Great Expectations",
     "option_3": "The Remains of the Day",
@@ -4555,7 +4582,7 @@
   },
   {
     "id": 791,
-    "question": "A novel in which, against a post-apocalyptic backdrop, a father tries to protect his son and keep them both alive after a great catastrophe.",
+    "question": "In which novel, set against a post-apocalyptic backdrop, does a father try to protect his son and keep them both alive after a great catastrophe?",
     "option_1": "The Road, by Cormac McCarthy",
     "option_2": "On the Road, by Jack Kerouac",
     "option_3": "4 3 2 1, by Paul Auster",
@@ -4564,11 +4591,11 @@
   },
   {
     "id": 792,
-    "question": "Which of the following works by Colson Whitehead has won the Pulitzer Prize?",
+    "question": "For which of the following novels was Colson Whitehead awarded the Pulitzer Prize in 2020?",
     "option_1": "The Nickel Boys",
-    "option_2": "Apex Hides the Hurt",
+    "option_2": "Crook Manifesto",
     "option_3": "Harlem Shuffle",
-    "option_4": "The Intuitionist",
+    "option_4": "The Underground Railroad",
     "correct_index": "The Nickel Boys"
   },
   {
@@ -4582,7 +4609,7 @@
   },
   {
     "id": 794,
-    "question": "An allegorical novel by Colson Whitehead, awarded the Pulitzer Prize, whose plot unfolds on the cotton plantations of Georgia, against the backdrop of the antebellum era.",
+    "question": "Which allegorical novel by Colson Whitehead, awarded the Pulitzer Prize, begins on a cotton plantation in Georgia, against the backdrop of the antebellum era?",
     "option_1": "The Underground Railroad",
     "option_2": "12 Years a Slave",
     "option_3": "I Am Not Your Negro",
@@ -4708,7 +4735,7 @@
   },
   {
     "id": 808,
-    "question": "What was the name of the Frenchman who inspired Alexandre Dumas to write The Count of Monte Cristo, and who was wrongly accused of being an English agent, imprisoned for seven years, released, inherited a treasure and took revenge for his unjust imprisonment by committing three murders?",
+    "question": "What was the name of the Frenchman whose story inspired Alexandre Dumas's novel \"The Count of Monte Cristo\"? According to the account, he was wrongly accused of being an English agent, imprisoned for seven years, released, inherited a treasure and took revenge by committing three murders.",
     "option_1": "Pierre Picaud",
     "option_2": "Pierre-Auguste Renoir",
     "option_3": "Pierre Ferma",
@@ -4870,7 +4897,7 @@
   },
   {
     "id": 827,
-    "question": "In 1886 the psychiatrist Richard von Krafft-Ebing coined the term \"masochism\", prompted by the work of Leopold von Sacher-Masoch and chiefly by his 1870 novella _____",
+    "question": "In 1890 the psychiatrist Richard von Krafft-Ebing coined the term \"masochism\", prompted by the work of Leopold von Sacher-Masoch and chiefly by his 1870 novella _____",
     "option_1": "Venus in Furs",
     "option_2": "The Story of O",
     "option_3": "120 Days of Sodom",
@@ -4879,7 +4906,7 @@
   },
   {
     "id": 830,
-    "question": "In the novel **\"Venus in Furs\"** by the Austrian author Leopold von Sacher-Masoch, what is Venus's real name?",
+    "question": "In the novella **\"Venus in Furs\"** by the Austrian author Leopold von Sacher-Masoch, what is Venus's real name?",
     "option_1": "Wanda von Dunajew",
     "option_2": "Nastasya Filippovna",
     "option_3": "Bella Swan",
@@ -4897,7 +4924,7 @@
   },
   {
     "id": 834,
-    "question": "Which Led Zeppelin song is a sample of Robert Plant's love of fantasy literature, and specifically of The Lord of the Rings?",
+    "question": "Which Led Zeppelin song mentions Mordor and Gollum, from the novel \"The Lord of the Rings\", by name?",
     "option_1": "Ramble On",
     "option_2": "Black Dog",
     "option_3": "Stairway to Heaven",
@@ -4933,7 +4960,7 @@
   },
   {
     "id": 858,
-    "question": "Which songwriter was awarded the Nobel Prize in Literature in 2016, becoming the first musician to win it?",
+    "question": "Which songwriter was awarded the Nobel Prize in Literature in 2016?",
     "option_1": "Bob Dylan",
     "option_2": "Leonard Cohen",
     "option_3": "Paul Simon",
@@ -4969,7 +4996,7 @@
   },
   {
     "id": 885,
-    "question": "The author J. D. Salinger, despite the interest of directors such as Elia Kazan and Steven Spielberg, never allowed which of his novels to be filmed?",
+    "question": "The author J. D. Salinger, despite the interest of directors such as Billy Wilder and Steven Spielberg, never allowed which of his novels to be filmed?",
     "option_1": "The Catcher in the Rye",
     "option_2": "Franny and Zooey",
     "option_3": "Nine Stories",
@@ -5023,12 +5050,12 @@
   },
   {
     "id": 892,
-    "question": "Roughly how old was Thomas Mann when \"Buddenbrooks\" was published in 1901?",
-    "option_1": "25–26",
+    "question": "How old was Thomas Mann when the novel \"Buddenbrooks\" was published, in February 1901?",
+    "option_1": "25",
     "option_2": "30",
     "option_3": "35",
     "option_4": "40",
-    "correct_index": "25–26"
+    "correct_index": "25"
   },
   {
     "id": 893,
@@ -5077,7 +5104,7 @@
   },
   {
     "id": 898,
-    "question": "Which French director brought \"The Marquise of O...\" to the cinema in 1976, winning a Special Jury Prize at Cannes?",
+    "question": "Which French director brought the novella \"The Marquise of O...\" to the cinema in 1976, winning the Grand Prix Spécial du Jury at Cannes?",
     "option_1": "Éric Rohmer",
     "option_2": "François Truffaut",
     "option_3": "Jean-Luc Godard",
@@ -5104,7 +5131,7 @@
   },
   {
     "id": 901,
-    "question": "What is the name of the fictional region in David Uclés's novel, which critics compared to an \"Iberian Macondo\"?",
+    "question": "What is the name of the fictional village in David Uclés's novel \"La península de las casas vacías\", which the author conceived as an \"Iberian Macondo\"?",
     "option_1": "Jándula",
     "option_2": "Macondo",
     "option_3": "Comala",
@@ -5122,12 +5149,12 @@
   },
   {
     "id": 903,
-    "question": "Which prize was awarded to Uclés's novel by the Spanish booksellers' organisation \"Cálamo\" of Zaragoza in 2024?",
-    "option_1": "The Cálamo Book of the Year Award",
-    "option_2": "The Cervantes Prize",
-    "option_3": "The Planeta Prize",
-    "option_4": "The National Narrative Prize",
-    "correct_index": "The Cálamo Book of the Year Award"
+    "question": "Which prize did David Uclés's novel \"La península de las casas vacías\" win for 2024, by readers' vote?",
+    "option_1": "The Premio Cálamo \"Libro del Año\"",
+    "option_2": "The Premio Cervantes",
+    "option_3": "The Premio Planeta",
+    "option_4": "The Premio Nacional de Narrativa",
+    "correct_index": "The Premio Cálamo \"Libro del Año\""
   },
   {
     "id": 904,
@@ -5203,7 +5230,7 @@
   },
   {
     "id": 912,
-    "question": "Russell Banks's \"The Magic Kingdom\" (2022) was the last novel the author published before his death. It was only the _____ in his career",
+    "question": "The novel \"The Magic Kingdom\" (2022) was the last one Russell Banks published before his death. Which of his novels was it, in order?",
     "option_1": "14th",
     "option_2": "5th",
     "option_3": "20th",
@@ -5231,11 +5258,11 @@
   {
     "id": 915,
     "question": "Through what narrative device does Russell Banks present Harley Mann's story in \"The Magic Kingdom\"?",
-    "option_1": "As transcriptions of recorded cassette tapes",
+    "option_1": "As transcriptions of old audio tapes",
     "option_2": "As a diary found in a chest",
     "option_3": "As a series of letters",
     "option_4": "As court transcripts",
-    "correct_index": "As transcriptions of recorded cassette tapes"
+    "correct_index": "As transcriptions of old audio tapes"
   },
   {
     "id": 916,
@@ -22095,6 +22122,15 @@
     "correct_index": "Bunny Corcoran"
   },
   {
+    "id": 3802,
+    "question": "For which novel did Patrick Modiano win the Prix Goncourt in 1978?",
+    "option_1": "«Missing Person»",
+    "option_2": "«Sundays in August»",
+    "option_3": "«So You Don't Get Lost in the Neighborhood»",
+    "option_4": "«The Ballerina»",
+    "correct_index": "«Missing Person»"
+  },
+  {
     "id": 3803,
     "question": "In Patrick Modiano's novel «Missing Person», what is the profession of the amnesiac hero Guy Roland, who is searching for who he once was?",
     "option_1": "Private detective",
@@ -22210,6 +22246,15 @@
     "option_3": "The 1890s",
     "option_4": "The 1920s",
     "correct_index": "The 1960s"
+  },
+  {
+    "id": 3817,
+    "question": "What is the English title of José Saramago's novel about a sudden epidemic of blindness?",
+    "option_1": "«Solitude»",
+    "option_2": "«Oblivion»",
+    "option_3": "«Blindness»",
+    "option_4": "«Silence»",
+    "correct_index": "«Blindness»"
   },
   {
     "id": 3818,
